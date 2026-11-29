@@ -64,13 +64,7 @@ def bloque(titulo: str, texto: str, origen: str = "") -> None:
         )
 
 
-def enlace_texto(etiqueta: str, url: str) -> None:
-    """Enlace secundario discreto, sin convertirlo en otro botón."""
-    if pc.es_url(url):
-        st.markdown(f'<a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(etiqueta)}</a>', unsafe_allow_html=True)
-
-
-def descarga_repositorio(etiqueta: str, url: str, ruta: str, clave: str, nombre_descarga: str = "", *, mostrar_nombre: bool = True) -> None:
+def descarga_repositorio(etiqueta: str, url: str, ruta: str, clave: str, nombre_descarga: str = "") -> None:
     """Descarga los bytes del repositorio local si existen; enlace directo como respaldo."""
     raiz = pc.DIR.parent.resolve()
     archivo = (raiz / ruta).resolve() if ruta else None
@@ -79,8 +73,7 @@ def descarga_repositorio(etiqueta: str, url: str, ruta: str, clave: str, nombre_
         st.download_button(etiqueta, data=archivo.read_bytes(), file_name=nombre,
                            mime=mimetypes.guess_type(nombre)[0] or "application/octet-stream",
                            key=clave, width="stretch", on_click="ignore")
-        if mostrar_nombre:
-            st.caption(nombre)
+        st.caption(nombre)
     elif pc.es_url(url):
         st.link_button(etiqueta + " (archivo en GitHub)", url, width="stretch")
         if nombre_descarga:

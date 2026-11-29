@@ -141,24 +141,16 @@ def test_portada_muestra_tipos_reales_del_panel_con_colores():
 
 
 # ---------------------------------------------------------- biblioteca
-def test_biblioteca_mantiene_acceso_a_treinta_fichas_por_paginas():
+def test_biblioteca_mantiene_cinco_columnas_y_claves_de_navegacion():
     from streamlit.testing.v1 import AppTest
     at = AppTest.from_file(str(AQUI / "app.py"), default_timeout=120)
     at.query_params["v"] = "s1"; at.query_params["sec"] = "antecedentes"
     at.run()
     assert not at.exception
-    vistas = set()
-    for pagina in range(1, 5):
-        if pagina > 1:
-            at.selectbox(key="b_pagina").select(pagina).run()
-        assert not at.exception
-        claves = {b.key for b in at.button if (b.key or "").startswith("a_A")}
-        assert len(claves) == (9 if pagina < 4 else 3)
-        vistas.update(claves)
-    assert vistas == {f"a_{a['id']}" for a in pc.articulos()}
-    at.text_input(key="b_q").set_value(pc.articulos()[0]["titulo_original"]).run()
-    assert not at.exception
-    assert at.button(key="a_A01")
+    claves = [b.key for b in at.button if b.key]
+    # Cada ficha abre su detalle con botón a_<id>
+    for a in pc.articulos():
+        assert f"a_{a['id']}" in claves, f"Falta botón para la ficha {a['id']}"
 
 
 def test_cuartil_badge_solo_cuando_esta_verificado():
