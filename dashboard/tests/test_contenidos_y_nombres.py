@@ -50,14 +50,24 @@ def test_lineas_visibles_y_navegables():
     at.query_params["v"] = "s1"; at.query_params["sec"] = "antecedentes"
     at.run()
     assert not at.exception
-    for i in range(1, 6):
-        assert not at.button(key=f"linea_{i}").disabled
-    at.button(key="linea_1").click().run()
+    texto = "\n".join(str(m.value) for m in at.markdown)
+    assert all(b["titulo"] in texto and b["texto"] in texto for b in CONT["antecedentes"])
+    assert not any((b.key or "").startswith("linea_") for b in at.button)
+    at.multiselect(key="b_eje").set_value([CONT["antecedentes"][0]["titulo"]]).run()
     assert not at.exception
-    assert at.multiselect(key="b_eje").value == [CONT["antecedentes"][0]["titulo"]]
-    at.button(key="linea_ficha_A01").click().run()
+    ids = {a["id"] for a in DOC["articulos"] if a["eje_tematico"] == CONT["antecedentes"][0]["titulo"]}
+    fichas = [b for b in at.button if (b.key or "").startswith("a_A")]
+    assert fichas and all(b.key[2:] in ids for b in fichas)
+    primera = fichas[0].key[2:]
+    fichas[0].click().run()
     assert not at.exception
-    assert at.query_params["art"] == ["A01"] or at.query_params["art"] == "A01"
+    assert at.query_params["art"] in ([primera], primera)
+    assert not any(b.key in ("p_menu", "f_volver_arriba") for b in at.button)
+    assert at.button(key="f_volver")
+    descargas = [e.proto.label for e in at.get("download_button")]
+    assert len(descargas) == 4
+    assert all(x.startswith("Descargar ") for x in descargas)
+    assert not any("Abrir" in str(e.proto.label) for e in at.get("link_button"))
 
 
 @pytest.mark.parametrize("sec", ["introduccion", "marco", "antecedentes", "metodos", "resultados", "discusion", "conclusiones"])

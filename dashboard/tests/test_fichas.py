@@ -41,4 +41,4 @@ def test_ficha_renderiza(n):
     at.run()
     assert not at.exception
     etiquetas = [b.label for b in at.button]
-    assert "Póster anterior" in etiquetas and "Póster siguiente" in etiquetas
+    assert "Anterior" in etiquetas and "Siguiente" in etiquetas

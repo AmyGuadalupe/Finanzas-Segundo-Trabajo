@@ -19,18 +19,25 @@ def _cabecera_menu() -> None:
 
 def _vista_seccion(clave: str) -> None:
     nombre = nav.NOMBRE_SECCION[clave]
-    with st.container(key="chips"):
-        cols = st.columns([1.5] + [1] * len(nav.SECCIONES), gap="small")
-        cols[0].button("Menú general", icon=":material/donut_large:", key="c_menu", on_click=nav.ir, args=("s1",), type="primary", width="stretch")
-        for col, (k, n) in zip(cols[1:], nav.SECCIONES):
-            col.button(n.split(" e ")[0] if k == "discusion" else n, key=f"c_{k}", on_click=nav.ir, args=("s1", k), width="stretch",
-                       type="secondary", disabled=(k == clave), help=n)
+    # Un selector compacto sustituye los ocho botones de navegación superiores.
+    opciones = ["menu", *nav.CLAVES_SECCION]
+    clave_selector = f"s1_selector_{clave}_{nav.ficha() or 'x'}"
+
+    def cambiar_seccion() -> None:
+        destino = st.session_state[clave_selector]
+        nav.ir("s1", None if destino == "menu" else destino)
+
+    st.selectbox("Ir a una sección", opciones, index=opciones.index(clave),
+                 format_func=lambda k: "Menú general" if k == "menu" else nav.NOMBRE_SECCION[k],
+                 key=clave_selector, on_change=cambiar_seccion)
     idx = nav.CLAVES_SECCION.index(clave) + 1
     st.markdown(f"<div class='fm-secc-cab'><div class='ic'>{es.icono_html(clave)}</div><div><small>Sección {idx} de 7</small>"
                 f"<h2 tabindex='-1' data-fm-foco>{html.escape(nombre)}</h2><span class='fm-indicador-seccion'>{idx:02d} / 07</span></div>{es.rueda_mini(nav.CLAVES_SECCION, clave)}</div>", unsafe_allow_html=True)
     if not (clave == "antecedentes" and nav.ficha()):
         st.markdown("<p class='fm-atajos'>Teclado: <kbd>←</kbd> <kbd>→</kbd> sección anterior o siguiente · <kbd>Esc</kbd> volver al menú circular</p>", unsafe_allow_html=True)
     secciones.RENDER[clave]()
+    if clave == "antecedentes" and nav.ficha():
+        return  # La ficha ya contiene sus controles de navegación.
     ant, sig = nav.vecinas(clave)
     st.divider()
     b = st.columns([1, 1, 1])
