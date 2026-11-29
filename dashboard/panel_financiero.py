@@ -23,6 +23,7 @@ import econometria as eco  # noqa: E402
 import exportes as ex  # noqa: E402
 import graficos as gr  # noqa: E402
 import metricas as mt  # noqa: E402
+import lectura_resultados as lr  # noqa: E402
 import nav  # noqa: E402
 import portal_config as pc  # noqa: E402
 import tabs_dashboard as td  # noqa: E402
@@ -327,6 +328,8 @@ tabs = st.tabs([":material/show_chart: Evolución", ":material/speed: Riesgo y d
 # 1. Evolución
 # ---------------------------------------------------------------------------
 with tabs[0]:
+    lr.mostrar_hallazgos(tabla("tabla2_riesgo_rentabilidad_por_tipo"), tabla("tabla3_modelo_principal"), tabla("tabla14_contrastes_tipo"))
+    lr.mostrar_galeria(RAIZ)
     SER = DF if vista == "serie" else None
     mostrar("rentabilidad_mensual", "Evolución mensual de la rentabilidad",
             lambda p: gr.fig_rent_mensual(CAT, SER, vista, RET, p, COLORES if p is P else COLORES_CLARO, SUB),
@@ -339,6 +342,11 @@ with tabs[0]:
             lambda p: gr.fig_acumulada(IND, vista, p, COLORES if p is P else COLORES_CLARO, SUB),
             "Calculado: índice = 100 × ∏(1 + r) desde el inicio del periodo elegido. "
             + ("Cada línea por tipo es una cartera de igual ponderación rebalanceada mensualmente." if vista == "categoria" else ""))
+
+    st.markdown("##### ¿En qué meses y categorías se concentraron las subidas y caídas?")
+    mostrar("mapa_mensual_retornos", "Mapa mensual de rentabilidades", lambda p: lr.figura_mapa_mensual(CAT, p),
+            "Promedio simple mensual entre las series seleccionadas, por tipo y moneda. La escala de color está centrada en cero; "
+            "los huecos corresponden a combinaciones sin observaciones. No se pondera por patrimonio.")
 
 # ---------------------------------------------------------------------------
 # 2. Riesgo y desempeño ajustado por riesgo
@@ -366,6 +374,14 @@ with tabs[1]:
                 "que los colores se distingan con cualquier visión; pasa el cursor sobre un punto para ver su nombre y su Sharpe.")
     else:
         st.info("La dispersión riesgo-rentabilidad necesita al menos 12 meses en la línea de tiempo.")
+
+    st.markdown("##### ¿Con qué frecuencia se registraron pérdidas o retornos bajos?")
+    umbral = st.slider("Umbral de rentabilidad mensual (%)", -10.0, 10.0, 0.0, 0.5, key="lectura_umbral")
+    frecuencias = lr.frecuencia_historica(DF, RET, umbral)
+    mostrar("frecuencia_historica", "Frecuencia histórica bajo el umbral", lambda p: lr.figura_frecuencia(frecuencias, umbral, p),
+            "Exploración descriptiva con los filtros activos. Cada fila representa un fondo-serie en un mes; "
+            "la frecuencia es el porcentaje de filas con retorno estrictamente inferior al umbral. No es una probabilidad futura "
+            "ni una estimación Monte Carlo. Cada moneda se analiza por separado.")
 
     st.markdown("##### Desempeño ajustado por riesgo por fondo-serie")
     vista_m = M.copy()
