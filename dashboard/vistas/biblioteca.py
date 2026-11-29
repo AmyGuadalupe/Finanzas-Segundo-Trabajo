@@ -64,7 +64,7 @@ def _badges_html(a: dict) -> str:
         chips.append(f'<span class="fm-badge {clase}">{html.escape(cuartil)}</span>')
     if a.get("revista"):
         chips.append(f'<span class="fm-badge rev">{html.escape(a["revista"][:22])}</span>')
-    docs = sum(1 for k in ("poster_pdf", "paper_pdf", "resumen_pdf", "presentacion_pdf") if pc.enlace_doc(a, k)[1])
+    docs = sum(1 for k, _, _ in pc.DOCUMENTOS if pc.enlace_doc(a, k)[1])
     if docs:
         chips.append(f'<span class="fm-badge doc">{docs}/4 docs</span>')
     return f'<div class="fm-tags">{"".join(chips)}</div>' if chips else ""
@@ -148,8 +148,8 @@ def ficha(id_: str) -> None:
         c = st.columns([3, 2])
         with c[0]:
             pares = "".join(_par(k, v) for k, v in [
-                ("Objetivo", a.get("objetivo")), ("Método", a.get("metodo")),
-                ("Resultados", a.get("resultados")), ("Contribución", a.get("contribucion")),
+                ("Objetivo", a.get("objetivo")), ("Método", a.get("datos_metodologia")),
+                ("Resultados", a.get("resultados")), ("Contribución", a.get("aporte")),
                 ("Referencia APA", a.get("referencia_apa"))])
             st.markdown(f"<div class='fm-bloque'>{pares}</div>", unsafe_allow_html=True)
         with c[1]:
@@ -158,17 +158,21 @@ def ficha(id_: str) -> None:
             if doi_url:
                 st.link_button(f"Abrir DOI · {a['doi']}", doi_url, width="stretch")
             st.markdown("<small style='color:#6a7284'>Documentos disponibles para esta ficha:</small>", unsafe_allow_html=True)
-            for clave, nombre in [("poster_pdf", "Póster"), ("paper_pdf", "Paper"), ("resumen_pdf", "Resumen"), ("presentacion_pdf", "Presentación")]:
-                ruta, url = pc.enlace_doc(a, clave)
-                estado = "disponible" if url else "pendiente"
+            st.caption("Los originales y las traducciones están en el repositorio; sus licencias de distribución requieren revisión individual.")
+            for clave, nombre, formato in pc.DOCUMENTOS:
+                estado, descarga = pc.enlace_doc(a, clave)
+                registro = a["documentos"][clave]
                 st.markdown(f"<div style='font-size:.82rem;font-weight:600;margin-bottom:4px'>{nombre}</div>{cm.chip_estado(estado)}", unsafe_allow_html=True)
-                from pathlib import Path as _P
-                if ruta and _P(str(ruta)).exists():
-                    with open(ruta, "rb") as fh:
-                        st.download_button(f"Descargar {nombre.lower()}", data=fh.read(), file_name=ruta.name,
-                                           mime="application/pdf", key=f"dl_{a['id']}_{clave}", width="stretch")
-                elif url:
-                    st.link_button(f"Abrir {nombre.lower()}", url, width="stretch")
+                if estado == "no_distribuible":
+                    if doi_url:
+                        st.link_button("Consultar fuente editorial", doi_url, width="stretch")
+                    continue
+                vis = registro.get("visualizacion_url", "")
+                if formato == "PDF" and pc.es_url(vis):
+                    st.link_button(f"Abrir {nombre.lower()}", vis, width="stretch")
+                if descarga:
+                    cm.descarga_repositorio(f"Descargar {formato} · {nombre}", descarga,
+                                            registro.get("ruta_repositorio", ""), f"dl_{a['id']}_{clave}")
             st.markdown("</div>", unsafe_allow_html=True)
         st.divider()
         b = st.columns([1, 1, 1])

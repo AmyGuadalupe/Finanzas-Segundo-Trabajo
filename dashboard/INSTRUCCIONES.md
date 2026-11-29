@@ -1,14 +1,10 @@
 # Instrucciones de uso y publicación
 
-## Incorporar documentos de Google Drive
-1. Suba cada archivo a Drive y compártalo con la opción de que cualquiera con el enlace pueda ver.
-2. Copie el enlace de compartir.
-3. Abra `config/documentos.json`, busque el póster por su identificador (A01 a A30) o el producto principal, pegue el enlace en el campo correspondiente (artículo en inglés, traducción, póster o proyecto) y cambie su estado a «disponible».
-4. Si un artículo no puede distribuirse públicamente, use el enlace editorial o el DOI y el estado «no distribuible».
-5. Guarde. El portal deriva solo la vista previa y la descarga; un campo vacío no genera botón.
+## Documentos incorporados desde GitHub
+El catálogo actual apunta al commit `12448ca`. Contiene 30 fichas de cuatro documentos, cuatro productos principales con PDF y ZIP y enlaces a las tres carpetas. No existe un ZIP general de proyectos publicado: se enlaza la carpeta 2. Si un artículo no permite redistribución, retire sus enlaces de descarga y use su DOI o enlace editorial y estado `no_distribuible`. El catálogo no constituye una auditoría de licencias.
 
 ## Actualizar el repositorio sin tocar la investigación
-Reemplace únicamente el contenido de la carpeta `dashboard/` del repositorio con esta carpeta. No modifique `codigo/`, `datos_crudos/`, `datos_procesados/`, `salidas/` ni `documentos/`. No cree una carpeta `dashboard/dashboard/`. La ruta de ejecución sigue siendo `dashboard/app.py`. Conserve la versión publicada hasta aprobar esta, y cambie la rama de publicación solo después de la aprobación.
+Para esta actualización, extraiga el parche en la raíz del repositorio, conservando la ruta `dashboard/`. Reemplace solo los archivos contenidos en el parche. No modifique `codigo/`, `datos_crudos/`, `datos_procesados/`, `salidas/` ni `documentos/`. No cree una carpeta `dashboard/dashboard/`. La ruta de ejecución sigue siendo `dashboard/app.py`. Conserve la versión publicada hasta aprobar esta, y cambie la rama de publicación solo después de la aprobación.
 
 ## Comprobar la aplicación tras publicar
 1. Abra el enlace público y confirme que carga la portada sin errores.

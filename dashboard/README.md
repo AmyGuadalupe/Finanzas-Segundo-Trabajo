@@ -10,7 +10,7 @@ Una aplicación Streamlit de tres vistas: portada, sección 01 (productos acadé
 - `app.py`: enrutador de las tres vistas.
 - `panel_financiero.py` y `tabs_dashboard.py`: sección 02 (diez pestañas).
 - `vistas/`: portada, menú radial, secciones, biblioteca de pósteres y productos principales.
-- `config/portal.json`, `config/documentos.json`, `config/contenido_secciones.json`: textos, enlaces y estados de documentos. Es el único lugar que se edita para incorporar documentos.
+- `config/portal.json`, `config/documentos.json`, `config/contenido_secciones.json`: textos, enlaces y estados de documentos. La configuración de enlaces se administra allí.
 - `nav.py`, `estilos.py`, `portal_config.py`, `cargas.py`, `datos.py`, `exportes.py`, `graficos.py`, `metricas.py`, `econometria.py`, `descargas.py`: módulos de apoyo.
 - `assets/`: escudo, fotografía y miniaturas (ver `assets/LEEME.md`).
 - `tests/`: pruebas automatizadas.
@@ -18,7 +18,7 @@ Una aplicación Streamlit de tres vistas: portada, sección 01 (productos acadé
 ## Principios de diseño
 - Solo lectura sobre la investigación: nunca se modifican los cinco scripts, el pipeline ni los datos crudos o procesados, y al abrir el portal no se extrae nada.
 - Sin datos simulados ni credenciales.
-- Documentos externos (artículos, traducciones, pósteres, proyectos Typst, journal) en Google Drive u otro servicio, enlazados por el JSON con un identificador único por póster. Un enlace vacío nunca se muestra como botón activo.
+- Los 94 PDF y 34 ZIP existentes en GitHub están enlazados mediante config/documentos.json al commit 12448ca. Cada ficha muestra cuatro documentos. Los archivos se descargan directamente desde la copia local del repositorio cuando existe; si no, mediante su URL en GitHub. Disponibilidad no equivale a autorización de redistribución: revisar individualmente las licencias de originales y traducciones.
 - Estados de disponibilidad discretos: disponible, en elaboración, pendiente, no distribuible.
 
 ## Descargas

@@ -1,47 +1,65 @@
 {
-  "version": 1,
-  "instrucciones": "Edite SOLO este archivo para incorporar documentos. Estados válidos: disponible, en_elaboracion, pendiente, no_distribuible. Un enlace vacío nunca se muestra como botón activo. Enlaces de Google Drive: pegue el enlace de 'Compartir' (cualquiera con el enlace puede ver); el portal deriva la vista previa y la descarga. Los artículos y traducciones que no puedan distribuirse públicamente deben usar 'enlace_editorial' o 'doi' y estado 'no_distribuible'.",
-  "alojamiento": "Google Drive u otro servicio compatible (los documentos no se suben a GitHub)",
+  "version": 2,
+  "instrucciones": "Enlaces de visualización y archivo original fijados al commit indicado. Disponibilidad en el repositorio no acredita licencia de redistribución; los artículos y traducciones requieren revisión individual. Los enlaces vacíos permanecen inactivos.",
+  "alojamiento": "GitHub · archivos del commit 12448ca",
   "productos": {
     "journal": {
       "titulo": "Journal científico",
-      "descripcion": "Artículo científico de la investigación (LaTeX, APA 7). Se incorporará al finalizar su elaboración.",
-      "estado": "en_elaboracion",
+      "descripcion": "Artículo científico definitivo de 30 páginas, con proyecto editable Typst.",
+      "estado": "disponible",
       "miniatura": "",
-      "visualizacion_url": "",
-      "descarga_pdf_url": "",
-      "proyecto_zip_url": ""
+      "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Journal%20Amy%20Pamela%20Guadalupe%20Cordova/Amy%20Pamela%20Guadalupe%20Cordova%20-%20JOURNAL%20UNIDAD%20II%20DEFINITIVO%2030%20PAGINAS.pdf",
+      "descarga_pdf_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Journal%20Amy%20Pamela%20Guadalupe%20Cordova/Amy%20Pamela%20Guadalupe%20Cordova%20-%20JOURNAL%20UNIDAD%20II%20DEFINITIVO%2030%20PAGINAS.pdf",
+      "proyecto_zip_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Journal%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_JOURNAL_TYPST.zip",
+      "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Journal Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - JOURNAL UNIDAD II DEFINITIVO 30 PAGINAS.pdf",
+      "ruta_zip": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Journal AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_JOURNAL_TYPST.zip"
     },
     "poster_principal": {
       "titulo": "Póster principal de la investigación",
-      "descripcion": "Póster del artículo con fuente de datos y código QR del repositorio.",
-      "estado": "en_elaboracion",
+      "descripcion": "Póster principal A0 de la investigación, con proyecto editable Typst.",
+      "estado": "disponible",
       "miniatura": "",
-      "visualizacion_url": "",
-      "descarga_pdf_url": "",
-      "proyecto_zip_url": ""
+      "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Poster%20de%20journal%20Amy%20Pamela%20Guadalupe%20Cordova/Amy%20Pamela%20Guadalupe%20Cordova%20-%20POSTER%20PRINCIPAL%20UNIDAD%20II%20A0.pdf",
+      "descarga_pdf_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Poster%20de%20journal%20Amy%20Pamela%20Guadalupe%20Cordova/Amy%20Pamela%20Guadalupe%20Cordova%20-%20POSTER%20PRINCIPAL%20UNIDAD%20II%20A0.pdf",
+      "proyecto_zip_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Poster%20del%20Journal%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_POSTER_PRINCIPAL_TYPST.zip",
+      "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Poster de journal Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - POSTER PRINCIPAL UNIDAD II A0.pdf",
+      "ruta_zip": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Poster del Journal AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_POSTER_PRINCIPAL_TYPST.zip"
     },
     "presentacion": {
       "titulo": "Presentación científica",
-      "descripcion": "Beamer de la exposición (máximo 10 diapositivas).",
-      "estado": "en_elaboracion",
+      "descripcion": "Presentación científica de la investigación y su proyecto editable Typst.",
+      "estado": "disponible",
       "miniatura": "",
-      "visualizacion_url": "",
-      "descarga_pdf_url": "",
-      "proyecto_zip_url": ""
+      "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Beamer%20Amy%20Pamela%20Guadalupe%20Cordova/Amy%20Pamela%20Guadalupe%20Cordova%20-%20BEAMER.pdf",
+      "descarga_pdf_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Beamer%20Amy%20Pamela%20Guadalupe%20Cordova/Amy%20Pamela%20Guadalupe%20Cordova%20-%20BEAMER.pdf",
+      "proyecto_zip_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20Beamer%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_BEAMER_TYPST.zip",
+      "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Beamer Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - BEAMER.pdf",
+      "ruta_zip": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete Beamer AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_BEAMER_TYPST.zip"
     },
     "paquete_general": {
       "titulo": "Paquete general de plantillas y proyectos",
-      "descripcion": "ZIP con las plantillas editables de todos los productos académicos.",
+      "descripcion": "Los 34 proyectos Typst están disponibles individualmente en la Carpeta 2. No se ha publicado un ZIP general.",
       "estado": "pendiente",
-      "descarga_url": ""
+      "descarga_url": "",
+      "carpeta_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/tree/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova"
+    },
+    "matriz": {
+      "titulo": "Matriz bibliográfica y estado del arte",
+      "miniatura": "",
+      "estado": "disponible",
+      "descripcion": "Matriz bibliográfica y estado del arte de los 30 artículos, con proyecto editable Typst.",
+      "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Anexos%20y%20estados%20del%20arte%20Amy%20Pamela%20Guadalupe%20Cordova/Amy%20Pamela%20Guadalupe%20Cordova%20-%20MATRIZ%20BIBLIOGRAFICA%20APA7.pdf",
+      "descarga_pdf_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Anexos%20y%20estados%20del%20arte%20Amy%20Pamela%20Guadalupe%20Cordova/Amy%20Pamela%20Guadalupe%20Cordova%20-%20MATRIZ%20BIBLIOGRAFICA%20APA7.pdf",
+      "proyecto_zip_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Anexos%20y%20Estado%20del%20Arte%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_MATRIZ_BIBLIOGRAFICA_TYPST.zip",
+      "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Anexos y estados del arte Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - MATRIZ BIBLIOGRAFICA APA7.pdf",
+      "ruta_zip": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Anexos y Estado del Arte AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_MATRIZ_BIBLIOGRAFICA_TYPST.zip"
     }
   },
   "articulos": [
     {
       "id": "A01",
       "numero": 1,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Bond vs. equity mutual fund performance using false discovery rate (FDR)",
       "titulo_es": "",
       "autores": [
@@ -69,30 +87,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_01_Huang_Lee_Rennie_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_01_Huang_Lee_Rennie_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_01_Huang_Lee_Rennie_2026.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_01_Huang_Lee_Rennie_2026-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_01_Huang_Lee_Rennie_2026-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_01_Huang_Lee_Rennie_2026-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_01_Huang_Lee_Rennie_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_01_Huang_Lee_Rennie_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_01_Huang_Lee_Rennie_2026.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_01_Huang_Lee_Rennie_2026_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_01_Huang_Lee_Rennie_2026_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_01_Huang_Lee_Rennie_2026_Typst.zip"
         }
       }
     },
     {
       "id": "A02",
       "numero": 2,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Performance and investment styles of international multi-asset funds during market crises",
       "titulo_es": "",
       "autores": [
@@ -120,30 +145,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_02_Leite_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_02_Leite_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_02_Leite_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_02_Leite_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_02_Leite_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_02_Leite_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_02_Leite_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_02_Leite_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_02_Leite_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_02_Leite_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_02_Leite_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_02_Leite_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A03",
       "numero": 3,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Bond mutual fund performance: Evidence from the skill ratio and false discovery rate",
       "titulo_es": "",
       "autores": [
@@ -171,30 +203,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_03_Huang_Lee_Rennie_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_03_Huang_Lee_Rennie_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_03_Huang_Lee_Rennie_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_03_Huang_Lee_Rennie_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_03_Huang_Lee_Rennie_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_03_Huang_Lee_Rennie_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_03_Huang_Lee_Rennie_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_03_Huang_Lee_Rennie_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_03_Huang_Lee_Rennie_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_03_Huang_Lee_Rennie_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_03_Huang_Lee_Rennie_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_03_Huang_Lee_Rennie_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A04",
       "numero": 4,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Assessing the performance and risk-adjusted returns of financial mutual funds",
       "titulo_es": "",
       "autores": [
@@ -222,30 +261,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_04_Malhotra_et_al_2023.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_04_Malhotra_et_al_2023.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_04_Malhotra_et_al_2023.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_04_Malhotra_et_al_2023-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_04_Malhotra_et_al_2023-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_04_Malhotra_et_al_2023-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_04_Malhotra_et_al_2023.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_04_Malhotra_et_al_2023.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_04_Malhotra_et_al_2023.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_04_Malhotra_et_al_2023_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_04_Malhotra_et_al_2023_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_04_Malhotra_et_al_2023_Typst.zip"
         }
       }
     },
     {
       "id": "A05",
       "numero": 5,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Navigating market volatility: Risk and return insights from Indian mutual funds",
       "titulo_es": "",
       "autores": [
@@ -273,30 +319,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_05_Malhotra_Singh_Ramani_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_05_Malhotra_Singh_Ramani_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_05_Malhotra_Singh_Ramani_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_05_Malhotra_Singh_Ramani_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_05_Malhotra_Singh_Ramani_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_05_Malhotra_Singh_Ramani_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_05_Malhotra_Singh_Ramani_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_05_Malhotra_Singh_Ramani_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_05_Malhotra_Singh_Ramani_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_05_Malhotra_Singh_Ramani_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_05_Malhotra_Singh_Ramani_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_05_Malhotra_Singh_Ramani_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A06",
       "numero": 6,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Assessing energy mutual funds: Performance, risks, and managerial skills",
       "titulo_es": "",
       "autores": [
@@ -324,30 +377,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_06_Malhotra_Nippani_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_06_Malhotra_Nippani_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_06_Malhotra_Nippani_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_06_Malhotra_Nippani_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_06_Malhotra_Nippani_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_06_Malhotra_Nippani_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_06_Malhotra_Nippani_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_06_Malhotra_Nippani_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_06_Malhotra_Nippani_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_06_Malhotra_Nippani_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_06_Malhotra_Nippani_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_06_Malhotra_Nippani_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A07",
       "numero": 7,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Biodiversity mutual funds and ETFs: Characteristics, performance, risk, and fees",
       "titulo_es": "",
       "autores": [
@@ -375,30 +435,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_07_Fang_Luo_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_07_Fang_Luo_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_07_Fang_Luo_2026.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_07_Fang_Luo_2026-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_07_Fang_Luo_2026-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_07_Fang_Luo_2026-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_07_Fang_Luo_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_07_Fang_Luo_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_07_Fang_Luo_2026.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_07_Fang_Luo_2026_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_07_Fang_Luo_2026_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_07_Fang_Luo_2026_Typst.zip"
         }
       }
     },
     {
       "id": "A08",
       "numero": 8,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Socially responsible investment and fund performance: The moderating roles of mutual funds' operating environments",
       "titulo_es": "",
       "autores": [
@@ -426,30 +493,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_08_Li_Li_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_08_Li_Li_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_08_Li_Li_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_08_Li_Li_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_08_Li_Li_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_08_Li_Li_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_08_Li_Li_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_08_Li_Li_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_08_Li_Li_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_08_Li_Li_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_08_Li_Li_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_08_Li_Li_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A09",
       "numero": 9,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Are ratings and past performance good predictors of future performance in emerging markets mutual funds?",
       "titulo_es": "",
       "autores": [
@@ -477,30 +551,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_09_Otero_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_09_Otero_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_09_Otero_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_09_Otero_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_09_Otero_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_09_Otero_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_09_Otero_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_09_Otero_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_09_Otero_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_09_Otero_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_09_Otero_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_09_Otero_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A10",
       "numero": 10,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Mutual fund performance: The model for selecting persistent winners",
       "titulo_es": "",
       "autores": [
@@ -528,30 +609,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_10_Mateus_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_10_Mateus_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_10_Mateus_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_10_Mateus_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_10_Mateus_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_10_Mateus_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_10_Mateus_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_10_Mateus_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_10_Mateus_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_10_Mateus_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_10_Mateus_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_10_Mateus_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A11",
       "numero": 11,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Flows, performance, and investor behavior: Evidence from mutual funds in China",
       "titulo_es": "",
       "autores": [
@@ -579,30 +667,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_11_Zhang_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_11_Zhang_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_11_Zhang_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_11_Zhang_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_11_Zhang_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_11_Zhang_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_11_Zhang_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_11_Zhang_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_11_Zhang_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_11_Zhang_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_11_Zhang_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_11_Zhang_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A12",
       "numero": 12,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Do not always chase last year's best mutual fund: Strategies for independent investing",
       "titulo_es": "",
       "autores": [
@@ -630,30 +725,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_12_Kothapalli_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_12_Kothapalli_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_12_Kothapalli_2026.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_12_Kothapalli_2026-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_12_Kothapalli_2026-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_12_Kothapalli_2026-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_12_Kothapalli_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_12_Kothapalli_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_12_Kothapalli_2026.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_12_Kothapalli_2026_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_12_Kothapalli_2026_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_12_Kothapalli_2026_Typst.zip"
         }
       }
     },
     {
       "id": "A13",
       "numero": 13,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Mutual funds' conditional performance free of data snooping bias",
       "titulo_es": "",
       "autores": [
@@ -681,30 +783,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_13_Hsu_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_13_Hsu_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_13_Hsu_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_13_Hsu_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_13_Hsu_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_13_Hsu_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_13_Hsu_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_13_Hsu_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_13_Hsu_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_13_Hsu_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_13_Hsu_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_13_Hsu_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A14",
       "numero": 14,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Screening US mutual funds for social responsibility and irresponsibility",
       "titulo_es": "",
       "autores": [
@@ -732,30 +841,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_14_Artinger_Kreuzer_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_14_Artinger_Kreuzer_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_14_Artinger_Kreuzer_2026.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_14_Artinger_Kreuzer_2026-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_14_Artinger_Kreuzer_2026-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_14_Artinger_Kreuzer_2026-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_14_Artinger_Kreuzer_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_14_Artinger_Kreuzer_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_14_Artinger_Kreuzer_2026.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_14_Artinger_Kreuzer_2026_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_14_Artinger_Kreuzer_2026_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_14_Artinger_Kreuzer_2026_Typst.zip"
         }
       }
     },
     {
       "id": "A15",
       "numero": 15,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Broken promises, competition, and capital allocation in the mutual fund industry",
       "titulo_es": "",
       "autores": [
@@ -783,30 +899,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_15_Abis_Lines_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_15_Abis_Lines_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_15_Abis_Lines_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_15_Abis_Lines_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_15_Abis_Lines_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_15_Abis_Lines_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_15_Abis_Lines_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_15_Abis_Lines_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_15_Abis_Lines_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_15_Abis_Lines_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_15_Abis_Lines_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_15_Abis_Lines_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A16",
       "numero": 16,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Sustainability or performance? Ratings and fund managers' incentives",
       "titulo_es": "",
       "autores": [
@@ -834,30 +957,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_16_Gantchev_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_16_Gantchev_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_16_Gantchev_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_16_Gantchev_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_16_Gantchev_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_16_Gantchev_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_16_Gantchev_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_16_Gantchev_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_16_Gantchev_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_16_Gantchev_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_16_Gantchev_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_16_Gantchev_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A17",
       "numero": 17,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "In the name of the law: How does legal distance affect US international mutual funds' financial performance?",
       "titulo_es": "",
       "autores": [
@@ -885,30 +1015,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_17_Fleta_Asin_Munoz_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_17_Fleta_Asin_Munoz_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_17_Fleta_Asin_Munoz_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_17_Fleta_Asin_Munoz_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_17_Fleta_Asin_Munoz_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_17_Fleta_Asin_Munoz_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_17_Fleta_Asin_Munoz_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_17_Fleta_Asin_Munoz_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_17_Fleta_Asin_Munoz_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_17_Fleta_Asin_Munoz_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_17_Fleta_Asin_Munoz_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_17_Fleta_Asin_Munoz_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A18",
       "numero": 18,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Institutional distance and US-based international mutual funds' financial performance",
       "titulo_es": "",
       "autores": [
@@ -936,30 +1073,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_18_Fleta_Asin_Munoz_2023.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_18_Fleta_Asin_Munoz_2023.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_18_Fleta_Asin_Munoz_2023.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_18_Fleta_Asin_Munoz_2023-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_18_Fleta_Asin_Munoz_2023-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_18_Fleta_Asin_Munoz_2023-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_18_Fleta_Asin_Munoz_2023.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_18_Fleta_Asin_Munoz_2023.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_18_Fleta_Asin_Munoz_2023.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_18_Fleta_Asin_Munoz_2023_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_18_Fleta_Asin_Munoz_2023_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_18_Fleta_Asin_Munoz_2023_Typst.zip"
         }
       }
     },
     {
       "id": "A19",
       "numero": 19,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Portfolio's weighted political risk and mutual fund performance: A text-based approach",
       "titulo_es": "",
       "autores": [
@@ -987,30 +1131,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_19_Nguyen_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_19_Nguyen_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_19_Nguyen_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_19_Nguyen_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_19_Nguyen_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_19_Nguyen_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_19_Nguyen_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_19_Nguyen_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_19_Nguyen_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_19_Nguyen_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_19_Nguyen_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_19_Nguyen_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A20",
       "numero": 20,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "The time-varying effects of geopolitical risk on mutual fund risk taking",
       "titulo_es": "",
       "autores": [
@@ -1038,30 +1189,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_20_Liu_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_20_Liu_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_20_Liu_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_20_Liu_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_20_Liu_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_20_Liu_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_20_Liu_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_20_Liu_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_20_Liu_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_20_Liu_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_20_Liu_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_20_Liu_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A21",
       "numero": 21,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Can managers' characteristics explain European bond mutual fund performance?",
       "titulo_es": "",
       "autores": [
@@ -1089,30 +1247,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_21_Duran_Santomil_2023.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_21_Duran_Santomil_2023.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_21_Duran_Santomil_2023.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_21_Duran_Santomil_2023-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_21_Duran_Santomil_2023-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_21_Duran_Santomil_2023-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_21_Duran_Santomil_2023.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_21_Duran_Santomil_2023.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_21_Duran_Santomil_2023.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_21_Duran_Santomil_2023_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_21_Duran_Santomil_2023_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_21_Duran_Santomil_2023_Typst.zip"
         }
       }
     },
     {
       "id": "A22",
       "numero": 22,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Managerial characteristics and performance of eurozone mutual funds",
       "titulo_es": "",
       "autores": [
@@ -1140,30 +1305,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_22_Tolikas_Callonnec_2023.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_22_Tolikas_Callonnec_2023.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_22_Tolikas_Callonnec_2023.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_22_Tolikas_Callonnec_2023-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_22_Tolikas_Callonnec_2023-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_22_Tolikas_Callonnec_2023-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_22_Tolikas_Callonnec_2023.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_22_Tolikas_Callonnec_2023.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_22_Tolikas_Callonnec_2023.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_22_Tolikas_Callonnec_2023_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_22_Tolikas_Callonnec_2023_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_22_Tolikas_Callonnec_2023_Typst.zip"
         }
       }
     },
     {
       "id": "A23",
       "numero": 23,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "The role of passive effects in the relationship between active management and short-term performance: Evidence from mutual fund portfolio holdings",
       "titulo_es": "",
       "autores": [
@@ -1191,30 +1363,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_23_Matallin_Mingo_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_23_Matallin_Mingo_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_23_Matallin_Mingo_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_23_Matallin_Mingo_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_23_Matallin_Mingo_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_23_Matallin_Mingo_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_23_Matallin_Mingo_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_23_Matallin_Mingo_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_23_Matallin_Mingo_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_23_Matallin_Mingo_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_23_Matallin_Mingo_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_23_Matallin_Mingo_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A24",
       "numero": 24,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Liquidity picking and fund performance",
       "titulo_es": "",
       "autores": [
@@ -1242,30 +1421,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_24_Jiao_Sarkissian_Schumacher_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_24_Jiao_Sarkissian_Schumacher_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_24_Jiao_Sarkissian_Schumacher_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_24_Jiao_Sarkissian_Schumacher_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_24_Jiao_Sarkissian_Schumacher_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_24_Jiao_Sarkissian_Schumacher_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_24_Jiao_Sarkissian_Schumacher_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_24_Jiao_Sarkissian_Schumacher_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_24_Jiao_Sarkissian_Schumacher_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_24_Jiao_Sarkissian_Schumacher_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_24_Jiao_Sarkissian_Schumacher_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_24_Jiao_Sarkissian_Schumacher_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A25",
       "numero": 25,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Country rotation and international mutual fund performance",
       "titulo_es": "",
       "autores": [
@@ -1293,30 +1479,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_25_Jiao_Karolyi_Ng_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_25_Jiao_Karolyi_Ng_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_25_Jiao_Karolyi_Ng_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_25_Jiao_Karolyi_Ng_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_25_Jiao_Karolyi_Ng_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_25_Jiao_Karolyi_Ng_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_25_Jiao_Karolyi_Ng_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_25_Jiao_Karolyi_Ng_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_25_Jiao_Karolyi_Ng_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_25_Jiao_Karolyi_Ng_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_25_Jiao_Karolyi_Ng_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_25_Jiao_Karolyi_Ng_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A26",
       "numero": 26,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Mutual fund performance and manager assets: The negative effect of outside holdings",
       "titulo_es": "",
       "autores": [
@@ -1344,30 +1537,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_26_Evans_Gil_Bazo_Lipson_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_26_Evans_Gil_Bazo_Lipson_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_26_Evans_Gil_Bazo_Lipson_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_26_Evans_Gil_Bazo_Lipson_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_26_Evans_Gil_Bazo_Lipson_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_26_Evans_Gil_Bazo_Lipson_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_26_Evans_Gil_Bazo_Lipson_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_26_Evans_Gil_Bazo_Lipson_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_26_Evans_Gil_Bazo_Lipson_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_26_Evans_Gil_Bazo_Lipson_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_26_Evans_Gil_Bazo_Lipson_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_26_Evans_Gil_Bazo_Lipson_2024_Typst.zip"
         }
       }
     },
     {
       "id": "A27",
       "numero": 27,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Capital allocation and the market for mutual funds: Inspecting the mechanism",
       "titulo_es": "",
       "autores": [
@@ -1395,30 +1595,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_27_Van_Binsbergen_Kim_Kim_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_27_Van_Binsbergen_Kim_Kim_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_27_Van_Binsbergen_Kim_Kim_2026.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_27_Van_Binsbergen_Kim_Kim_2026-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_27_Van_Binsbergen_Kim_Kim_2026-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_27_Van_Binsbergen_Kim_Kim_2026-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_27_Van_Binsbergen_Kim_Kim_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_27_Van_Binsbergen_Kim_Kim_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_27_Van_Binsbergen_Kim_Kim_2026.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_27_Van_Binsbergen_Kim_Kim_2026_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_27_Van_Binsbergen_Kim_Kim_2026_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_27_Van_Binsbergen_Kim_Kim_2026_Typst.zip"
         }
       }
     },
     {
       "id": "A28",
       "numero": 28,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Active mutual fund common owners' returns and proxy voting behavior",
       "titulo_es": "",
       "autores": [
@@ -1446,30 +1653,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_28_Charoenwong_Ni_Ye_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_28_Charoenwong_Ni_Ye_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_28_Charoenwong_Ni_Ye_2026.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_28_Charoenwong_Ni_Ye_2026-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_28_Charoenwong_Ni_Ye_2026-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_28_Charoenwong_Ni_Ye_2026-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_28_Charoenwong_Ni_Ye_2026.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_28_Charoenwong_Ni_Ye_2026.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_28_Charoenwong_Ni_Ye_2026.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_28_Charoenwong_Ni_Ye_2026_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_28_Charoenwong_Ni_Ye_2026_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_28_Charoenwong_Ni_Ye_2026_Typst.zip"
         }
       }
     },
     {
       "id": "A29",
       "numero": 29,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Uncovering the risk-return trade-off through ridge regressions",
       "titulo_es": "",
       "autores": [
@@ -1497,30 +1711,37 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_29_Alemany_Arago_Salvador_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_29_Alemany_Arago_Salvador_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_29_Alemany_Arago_Salvador_2025.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_29_Alemany_Arago_Salvador_2025-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_29_Alemany_Arago_Salvador_2025-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_29_Alemany_Arago_Salvador_2025-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_29_Alemany_Arago_Salvador_2025.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_29_Alemany_Arago_Salvador_2025.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_29_Alemany_Arago_Salvador_2025.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_29_Alemany_Arago_Salvador_2025_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_29_Alemany_Arago_Salvador_2025_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_29_Alemany_Arago_Salvador_2025_Typst.zip"
         }
       }
     },
     {
       "id": "A30",
       "numero": 30,
-      "estado": "en_elaboracion",
+      "estado": "disponible",
       "titulo_original": "Portfolio optimisation using alternative risk measures",
       "titulo_es": "",
       "autores": [
@@ -1548,26 +1769,51 @@
       "miniatura": "",
       "documentos": {
         "articulo_en": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_30_Lorimer_Van_Schalkwyk_Szczygielski_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_30_Lorimer_Van_Schalkwyk_Szczygielski_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_30_Lorimer_Van_Schalkwyk_Szczygielski_2024.pdf",
+          "licencia": "por_verificar"
         },
         "traduccion_es": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_30_Lorimer_Van_Schalkwyk_Szczygielski_2024-only-translated.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos%20traducidos%20al%20espa%C3%B1ol%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_30_Lorimer_Van_Schalkwyk_Szczygielski_2024-only-translated.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_30_Lorimer_Van_Schalkwyk_Szczygielski_2024-only-translated.pdf",
+          "licencia": "por_verificar"
         },
         "poster_pdf": {
-          "estado": "pendiente",
-          "visualizacion_url": "",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_30_Lorimer_Van_Schalkwyk_Szczygielski_2024.pdf",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters%20de%20articulos%20Amy%20Pamela%20Guadalupe%20Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_30_Lorimer_Van_Schalkwyk_Szczygielski_2024.pdf",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_30_Lorimer_Van_Schalkwyk_Szczygielski_2024.pdf"
         },
         "proyecto_zip": {
-          "estado": "pendiente",
-          "descarga_url": ""
+          "estado": "disponible",
+          "visualizacion_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_30_Lorimer_Van_Schalkwyk_Szczygielski_2024_Typst.zip",
+          "descarga_url": "https://raw.githubusercontent.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete%20de%20Posters%20AMY%20PAMELA%20GUADALUPE%20CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_30_Lorimer_Van_Schalkwyk_Szczygielski_2024_Typst.zip",
+          "ruta_repositorio": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/Templete de Posters AMY PAMELA GUADALUPE CORDOVA/Amy_Pamela_Guadalupe_Cordova_Poster_30_Lorimer_Van_Schalkwyk_Szczygielski_2024_Typst.zip"
         }
       }
     }
   ],
-  "fuente_metadatos": "Matriz_Bibliografica_APA7.zip (matriz_bibliografica_apa7.typ), entregada por la estudiante. Títulos, autores, revistas, años, DOI, objetivo, muestra, método, hallazgo y aportes han sido transcritos de esta matriz. Los Q1/Q2 son SJR 2025 consignados en la matriz: no equivalen a verificación individual en Scopus; se conserva cuartil_verificado=false."
+  "fuente_metadatos": "Matriz_Bibliografica_APA7.zip (matriz_bibliografica_apa7.typ), entregada por la estudiante. Títulos, autores, revistas, años, DOI, objetivo, muestra, método, hallazgo y aportes han sido transcritos de esta matriz. Los Q1/Q2 son SJR 2025 consignados en la matriz: no equivalen a verificación individual en Scopus; se conserva cuartil_verificado=false.",
+  "commit_fuente": "12448cacd2bd7fe9a176d2d0043256a802c50be4",
+  "carpetas": [
+    {
+      "titulo": "Carpeta 1 · Productos",
+      "descripcion": "94 PDF: journal, presentación, póster principal, matriz, 30 artículos, 30 traducciones y 30 pósteres.",
+      "url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/tree/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova"
+    },
+    {
+      "titulo": "Carpeta 2 · Desarrollo",
+      "descripcion": "34 proyectos ZIP editables en Typst.",
+      "url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/tree/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova"
+    },
+    {
+      "titulo": "Carpeta 3 · Base de datos y código",
+      "descripcion": "Scripts, bases, salidas, documentación y verificación existentes.",
+      "url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo/tree/12448cacd2bd7fe9a176d2d0043256a802c50be4/Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/3_Base_de_datos_y_codigo_Amy_Pamela_Guadalupe_Cordova"
+    }
+  ]
 }

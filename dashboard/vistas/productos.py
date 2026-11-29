@@ -4,7 +4,6 @@ from __future__ import annotations
 import html
 
 import streamlit as st
-import streamlit.components.v1 as components
 
 import portal_config as pc
 from vistas import comunes as cm
@@ -29,9 +28,8 @@ def _boton(etiqueta: str, url: str, icono: str, clave: str, estado: str) -> None
 
 def _visor(url: str, titulo: str, clave: str, alto: int = 620) -> None:
     if pc.es_url(url):
-        with st.expander(f"Visualizar · {titulo}", icon=":material/visibility:"):
-            components.iframe(pc.url_visor(url), height=alto, scrolling=True)
-            st.link_button("Abrir a pantalla completa", pc.url_visor(url), icon=":material/fullscreen:")
+        # GitHub impide la incrustación de páginas blob mediante iframe.
+        st.link_button(f"Visualizar · {titulo}", pc.url_visor(url), icon=":material/visibility:", width="stretch")
     else:
         st.button(f"Visualizar · {titulo}", icon=":material/visibility_off:", disabled=True, width="stretch", key=f"vis_{clave}")
 
@@ -43,8 +41,8 @@ def _tarjeta(clave: str, d: dict, icono: str, ancha: bool = False, extra_repo: s
     st.caption(d["descripcion"])
     vis = d.get("visualizacion_url", "")
     _visor(vis, d["titulo"], clave)
-    _boton("Descargar PDF", pc.url_descarga(d.get("descarga_pdf_url", "")) if d.get("descarga_pdf_url") else "", ":material/picture_as_pdf:", f"pdf_{clave}", d.get("estado", ""))
-    _boton("Proyecto fuente editable (ZIP)", pc.url_descarga(d.get("proyecto_zip_url", "")) if d.get("proyecto_zip_url") else "", ":material/folder_zip:", f"zip_{clave}", d.get("estado", ""))
+    cm.descarga_repositorio("Descargar PDF", d.get("descarga_pdf_url", ""), d.get("ruta_pdf", ""), f"pdf_{clave}")
+    cm.descarga_repositorio("Proyecto fuente editable (ZIP)", d.get("proyecto_zip_url", ""), d.get("ruta_zip", ""), f"zip_{clave}")
     if extra_repo:
         st.link_button("Repositorio GitHub", extra_repo, icon=":material/code:", width="stretch")
 
@@ -53,17 +51,23 @@ def render() -> None:
     p = pc.portal()
     pr = pc.documentos()["productos"]
     st.markdown("<h2 style='margin-top:2rem'>Productos académicos principales</h2>", unsafe_allow_html=True)
-    st.caption("Los documentos se alojan fuera del repositorio (Google Drive u otro servicio) y se administran desde config/documentos.json. "
-               "Mientras estén en elaboración se muestran con su estado, sin enlaces inventados.")
-    c = st.columns(3, gap="medium")
+    st.caption("Documentos publicados en GitHub; enlaces fijados a la versión comprobada del repositorio.")
+    c = st.columns(2, gap="medium")
     with c[0]:
         _tarjeta("journal", pr["journal"], "article", extra_repo=p["repositorio_url"])
     with c[1]:
         _tarjeta("poster", pr["poster_principal"], "image")
-    with c[2]:
+    with c[0]:
         _tarjeta("presentacion", pr["presentacion"], "slideshow", ancha=True)
+    with c[1]:
+        _tarjeta("matriz", pr["matriz"], "article")
     g = pr["paquete_general"]
     st.markdown("<div class='fm-bloque' style='margin-top:14px'><h4>Paquete general de plantillas y proyectos académicos "
                 f"{cm.chip_estado(g.get('estado', 'pendiente'))}</h4><p class='vacio'>{html.escape(g['descripcion'])} "
                 "Los proyectos se desarrollan en Typst, sin perjuicio de los requisitos de LaTeX de la consigna docente.</p></div>", unsafe_allow_html=True)
-    _boton("Descargar paquete ZIP general", pc.url_descarga(g.get("descarga_url", "")) if g.get("descarga_url") else "", ":material/folder_zip:", "zip_general", g.get("estado", ""))
+    if pc.es_url(g.get("carpeta_url")):
+        st.link_button("Abrir los proyectos editables en GitHub", g["carpeta_url"], width="stretch")
+    st.markdown("### Carpetas de entrega")
+    for carpeta in pc.documentos()["carpetas"]:
+        st.caption(carpeta["descripcion"])
+        st.link_button(carpeta["titulo"], carpeta["url"], width="stretch")

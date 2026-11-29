@@ -62,3 +62,16 @@ def bloque(titulo: str, texto: str, origen: str = "") -> None:
             "<p class='vacio'>Este apartado se incorporará desde el journal definitivo (config/contenido_secciones.json).</p></div>",
             unsafe_allow_html=True,
         )
+
+
+def descarga_repositorio(etiqueta: str, url: str, ruta: str, clave: str) -> None:
+    """Descarga los bytes del repositorio local si existen; enlace directo como respaldo."""
+    from pathlib import Path
+    raiz = pc.DIR.parent.resolve()
+    archivo = (raiz / ruta).resolve() if ruta else None
+    if archivo and raiz in archivo.parents and archivo.is_file():
+        st.download_button(etiqueta, data=archivo.read_bytes(), file_name=archivo.name,
+                           mime=mimetypes.guess_type(archivo.name)[0] or "application/octet-stream",
+                           key=clave, width="stretch")
+    elif pc.es_url(url):
+        st.link_button(etiqueta + " (archivo en GitHub)", url, width="stretch")
