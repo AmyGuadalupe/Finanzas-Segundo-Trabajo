@@ -34,11 +34,11 @@
 /* poster (si existe) ocupa la parte superior; si no, el placeholder suave */
 [class*="st-key-art_"] .fm-poster{position:relative;height:124px;background:
   linear-gradient(135deg,#eceee8 0,#f5f6f1 100%);overflow:hidden;border-bottom:1px solid var(--linea)}
-[class*="st-key-art_"] .fm-poster img{width:100%;height:100%;object-fit:cover;display:block;
-  transform:scale(1.04);transition:transform .7s var(--ease),filter .4s}
-[class*="st-key-art_"]:hover .fm-poster img{transform:scale(1.11);filter:saturate(1.05)}
+[class*="st-key-art_"] .fm-poster img{width:100%;height:100%;object-fit:contain;display:block;
+  transform:none;transition:transform .7s var(--ease),filter .4s}
+[class*="st-key-art_"]:hover .fm-poster img{transform:none;filter:saturate(1.05)}
 [class*="st-key-art_"] .fm-poster::after{content:"";position:absolute;inset:0;background:
-  linear-gradient(180deg,transparent 56%,rgba(40,36,28,.14));pointer-events:none}
+  none;pointer-events:none}
 
 /* banda inferior con cuartil / revista verificada */
 [class*="st-key-art_"] .fm-tags{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:6px;flex-wrap:wrap;z-index:3}

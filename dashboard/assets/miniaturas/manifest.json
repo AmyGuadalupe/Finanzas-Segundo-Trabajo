@@ -1,0 +1,942 @@
+[
+  {
+    "miniatura": "assets/miniaturas/journal.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Journal Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - JOURNAL UNIDAD II DEFINITIVO 30 PAGINAS.pdf",
+    "pagina": 1,
+    "paginas_pdf": 30,
+    "ancho": 920,
+    "alto": 1300,
+    "sha256_pdf": "2193fecc2687372fda6bbd33414115b32cd88c18b2a439767f75560b77279b05",
+    "sha256_imagen": "47f797880c8f3aec318eaad786034d05e6aae20d1509918a4072e741a2552cb6"
+  },
+  {
+    "miniatura": "assets/miniaturas/poster_principal.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Poster de journal Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - POSTER PRINCIPAL UNIDAD II A0.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1203,
+    "alto": 1700,
+    "sha256_pdf": "5cbf2ffd1acd62d4898694e958ff882b2e4cf451ff96e88ed49129bd869018fd",
+    "sha256_imagen": "c3cf256065064c1383e5736278673b90962a3f4a19ad3c5c37f654dc931545ce"
+  },
+  {
+    "miniatura": "assets/miniaturas/presentacion.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Beamer Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - BEAMER.pdf",
+    "pagina": 1,
+    "paginas_pdf": 10,
+    "ancho": 1300,
+    "alto": 732,
+    "sha256_pdf": "a3368341087b268149cd3d391a998ae41dfacbb87ec0e6c888ed1a522bcbd08c",
+    "sha256_imagen": "9bafdea7dea9e85c3abd00d6387b6ec88b4662c8fff83b9262912f8ddbe57e8a"
+  },
+  {
+    "miniatura": "assets/miniaturas/matriz.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Anexos y estados del arte Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - MATRIZ BIBLIOGRAFICA APA7.pdf",
+    "pagina": 1,
+    "paginas_pdf": 12,
+    "ancho": 920,
+    "alto": 1300,
+    "sha256_pdf": "f2466d3956821fbad10f3ff79408cb3adf82e1fcf0c98bb93fc9e809d6cdfd9e",
+    "sha256_imagen": "ef4e6d15f1742ace37a9de0b084210868e2d3ce6553a3ca0e07d0a73ab8960fd"
+  },
+  {
+    "miniatura": "assets/miniaturas/a01_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_01_Huang_Lee_Rennie_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "ece1e4dfb1c1281c566c1f8aac2112ec345d3ad0ab3abdb1ff00ad722e96ebed",
+    "sha256_imagen": "e86edaf5101abb0f38e86661b9eec43f7e9cf59853eb6cd65a27809b55120481"
+  },
+  {
+    "miniatura": "assets/miniaturas/a01_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_01_Huang_Lee_Rennie_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 25,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "a48563454953177947238dbe6f9f71c8bb5f1329e076bc1546298790df95a49e",
+    "sha256_imagen": "7d21435fb5cd95f5d3b4f373f9676f77a61d5467d7ab33e636db92bcaf1d793d"
+  },
+  {
+    "miniatura": "assets/miniaturas/a01_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_01_Huang_Lee_Rennie_2026-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 25,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "a04f240bd69d376ae358529df3ceaf828986a0e24179bc6c2b77e85a447c0467",
+    "sha256_imagen": "b910dbff3bdc880f78e81be9edc542cae3aabd0adbb3102eca0dd087f3e519ae"
+  },
+  {
+    "miniatura": "assets/miniaturas/a02_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_02_Leite_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "63046b99a7dd1d24289ae201bee9e20555870c0bf3e57df9edd84b2fe9a405c3",
+    "sha256_imagen": "a547ad0c482ef7d8565794c37af46d86a6add07badeb1033f67d51e3dd1f8d57"
+  },
+  {
+    "miniatura": "assets/miniaturas/a02_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_02_Leite_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 23,
+    "ancho": 660,
+    "alto": 1000,
+    "sha256_pdf": "ee4b411b01b9781339c22da115407819e981e9d9dca4d8465957ccebc665e9c3",
+    "sha256_imagen": "c70d6673249e01141cae6bd9ccdb7e34a594453b33eb21bdc99a694eed6a70cd"
+  },
+  {
+    "miniatura": "assets/miniaturas/a02_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_02_Leite_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 23,
+    "ancho": 660,
+    "alto": 1000,
+    "sha256_pdf": "10b34e23e181081337692eb5f39ea62ca6bbf3ef13ec5c10fe396a1adea8b0a6",
+    "sha256_imagen": "413f66d597631b7e5239520cb84d23de59d1d0e67588febc44c0708eeb7489ec"
+  },
+  {
+    "miniatura": "assets/miniaturas/a03_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_03_Huang_Lee_Rennie_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1600,
+    "alto": 1132,
+    "sha256_pdf": "a46ec770bbcbf92f5e0743de3f755ee4bcbd04bfb64d3c296ca104dc413b4b4e",
+    "sha256_imagen": "929758e49bfbff53092064501fb9d42e5a3cd9a5ec81838f5c0aef244cde0d5f"
+  },
+  {
+    "miniatura": "assets/miniaturas/a03_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_03_Huang_Lee_Rennie_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 30,
+    "ancho": 696,
+    "alto": 1000,
+    "sha256_pdf": "59bf569e76a43e36b51184fa06b8205a4903939a6ccc82f9353d6fa981649c07",
+    "sha256_imagen": "c728341da6e0168fc8367a6f18d57934e549f1c087fb7e55cf5f5576dfc45050"
+  },
+  {
+    "miniatura": "assets/miniaturas/a03_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_03_Huang_Lee_Rennie_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 30,
+    "ancho": 696,
+    "alto": 1000,
+    "sha256_pdf": "8008e73e718f17bca2fde26eb1156d1f77667759e9564275a51b83a1e38cc0e4",
+    "sha256_imagen": "e94748ed7a24cddbb8344b7bf3e77c88094c9a61f10c79dc8d29a2c9103ac690"
+  },
+  {
+    "miniatura": "assets/miniaturas/a04_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_04_Malhotra_et_al_2023.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "e7115692648ef0ab8df9c772a18e86fd83397b80b264d4b9d9d9d45e675436a9",
+    "sha256_imagen": "e7b548dacf1b6f7fda1118108024b98a469b79c58d6827d0f694fe9898d214a9"
+  },
+  {
+    "miniatura": "assets/miniaturas/a04_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_04_Malhotra_et_al_2023.pdf",
+    "pagina": 1,
+    "paginas_pdf": 17,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "c787d3fb0d92fa839dc52c1af0e2477f217f114b61d3eae43e0b73072c0866cd",
+    "sha256_imagen": "0d0ec9b2a90a7cb98fbe2c81bf9a532a0aee6e061d583794339ee4b98b7284af"
+  },
+  {
+    "miniatura": "assets/miniaturas/a04_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_04_Malhotra_et_al_2023-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 17,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "a8cf2b5b0f06298692ff7f5d7a5142f7b1aad670e52cb3773da6ce0a328507c6",
+    "sha256_imagen": "8a7296b5cd36f5a754bafe032fda20e6895762b8f2533ef1a9f051a6a2047113"
+  },
+  {
+    "miniatura": "assets/miniaturas/a05_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_05_Malhotra_Singh_Ramani_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1600,
+    "alto": 1132,
+    "sha256_pdf": "e7118bbad44a96d4c0a17f2bb39345c88152f72d4c4a2bd9789c731f5c784db8",
+    "sha256_imagen": "eb8a0d4272e42b9c560d83fa363ead7db4faf723fdd0c7dff1f82aaefae552a0"
+  },
+  {
+    "miniatura": "assets/miniaturas/a05_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_05_Malhotra_Singh_Ramani_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 22,
+    "ancho": 762,
+    "alto": 1000,
+    "sha256_pdf": "fb3febd1878002369f150723deba3c04f505106aae711843f61d3f193ea2b4c2",
+    "sha256_imagen": "d1132cbfdcdad1a89dcbc69a6d91523b4613febe86f9e7861fae7060d6327f2a"
+  },
+  {
+    "miniatura": "assets/miniaturas/a05_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_05_Malhotra_Singh_Ramani_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 22,
+    "ancho": 762,
+    "alto": 1000,
+    "sha256_pdf": "b4220e68e0456caec09e509534d7d176e93627a220c9a2d8f5de0612e7edd899",
+    "sha256_imagen": "6d5480ac386f5f16bb69a6817dcdd5deb757e21324ff1f5719300e5610688492"
+  },
+  {
+    "miniatura": "assets/miniaturas/a06_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_06_Malhotra_Nippani_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "44d2ad75f3e1efb8bb184526c6c3ab2a82c800b6a1d2ae8f5e307f4c86c615da",
+    "sha256_imagen": "12f70ebccdb0a0607b94f66c4d8b09bfc280aa03613bafd4bffec49d0538076c"
+  },
+  {
+    "miniatura": "assets/miniaturas/a06_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_06_Malhotra_Nippani_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 18,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "0f79c4e29e24def60e62a11759568dd78c4493784dbb33390ca51fbef80c6104",
+    "sha256_imagen": "c6ba62616f79e8f470777b65cee50e734438599a936ed5def2adb22428889cb2"
+  },
+  {
+    "miniatura": "assets/miniaturas/a06_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_06_Malhotra_Nippani_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 18,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "1020d9860de0ea8bf3fb8fdac25eedbeb4a990c5011affa5b8184e9b8c6f1c0e",
+    "sha256_imagen": "636b77cca43fb7b0429fa8474ac60ad9970753f9555d0b9a40e328f806860015"
+  },
+  {
+    "miniatura": "assets/miniaturas/a07_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_07_Fang_Luo_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "699a7a835426e361becb4d4d97c0366d105a3a2da6c23dc7b1ab84e28cb6acfe",
+    "sha256_imagen": "ad47fc094b6737a60eb39f6144a5fdb28f1b9b9efe7b9b892ccd4d9e6b59d656"
+  },
+  {
+    "miniatura": "assets/miniaturas/a07_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_07_Fang_Luo_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 15,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "c85a9890d1ab51538a500549e685b328e231505de54630348e748a8c12bcb904",
+    "sha256_imagen": "7734f5c99300ab4061adc951bde2154a8bd6f33d2d6153b3512b5f6c13c54f56"
+  },
+  {
+    "miniatura": "assets/miniaturas/a07_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_07_Fang_Luo_2026-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 15,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "8627618491c6c3036dbe3c08dbfb20cd0ff24c217eff6429bef6844cad6f233a",
+    "sha256_imagen": "5f4f75748eee39cd07d5ddf4cefb73b78a6a33d8e7b265e42de9e0a39d82d7df"
+  },
+  {
+    "miniatura": "assets/miniaturas/a08_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_08_Li_Li_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "6c08aa131959eda7d1dbbb01e6d02e194ac9ba39021fd0e9e5b300e38d7909fe",
+    "sha256_imagen": "9bfe599c99974cba411b6ff7603e35d46e4f018de6ce7ae5d4336165d2521f68"
+  },
+  {
+    "miniatura": "assets/miniaturas/a08_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_08_Li_Li_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 12,
+    "ancho": 750,
+    "alto": 1000,
+    "sha256_pdf": "734041f0987353f6a2d4c6c79e14adb069d959c14e391d2896407261567fbd3e",
+    "sha256_imagen": "c810142608d3c675de1f2cedb868b1e0b7fc9a8785a8c28b6387408db660a5cc"
+  },
+  {
+    "miniatura": "assets/miniaturas/a08_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_08_Li_Li_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 12,
+    "ancho": 750,
+    "alto": 1000,
+    "sha256_pdf": "7048df92b7ffb4fdc6e15494dbd6ef87d46599c92c2ad534a06322f1e561d9d7",
+    "sha256_imagen": "26c98b4770d3dbffbd75920ee6929bf6cff4485a28dba5dba5a5eb663fb0a823"
+  },
+  {
+    "miniatura": "assets/miniaturas/a09_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_09_Otero_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "04adcc3a10de52a5b8a34f6151aa45b9408ad449e3e74e76c0bf116359a9b0b5",
+    "sha256_imagen": "f26764ed983a6bfd1e4a1fc1ffa6677198295c95a5ea82da24ac4733a84bec78"
+  },
+  {
+    "miniatura": "assets/miniaturas/a09_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_09_Otero_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 18,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "2d996b02d8c91ddd3303029535e57146265029f36da8749b1b97eed4f85cc601",
+    "sha256_imagen": "ee868bbc15299a37dc26695d8bfa942faa0b3f9a514850d004cfdea145c49f2c"
+  },
+  {
+    "miniatura": "assets/miniaturas/a09_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_09_Otero_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 18,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "7763a3c7fbacf3eee8b71581b6bd89cf9b9c5c253b1eee5976b5b2e5f5ae071f",
+    "sha256_imagen": "7fd932da4fcae6a497576953260b2f030ca1afb483b25dc2202985fbd305536b"
+  },
+  {
+    "miniatura": "assets/miniaturas/a10_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_10_Mateus_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "4af3f8f55a529347179c6d168d52154aeb4e8cbf1901973234fe4dcfe6bd3af8",
+    "sha256_imagen": "f43ad74e0e12580442950b39fe38f838b86cda00a12e6cd391fc943873a95f66"
+  },
+  {
+    "miniatura": "assets/miniaturas/a10_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_10_Mateus_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 24,
+    "ancho": 762,
+    "alto": 1000,
+    "sha256_pdf": "cf602ad3b7112a5d6406f8aa170ef8575d48f925d2c1fd97e3b064c3e6277487",
+    "sha256_imagen": "36f32459509d48c0f2f7b5f1577659f9c9bb6ef7273415ca7122ad23c05673a9"
+  },
+  {
+    "miniatura": "assets/miniaturas/a10_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_10_Mateus_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 24,
+    "ancho": 762,
+    "alto": 1000,
+    "sha256_pdf": "e3c50995d7b868459ca0dc1d0631c439d615b933cb71fd1a88389cf1b5350be7",
+    "sha256_imagen": "bfda09a56dad756ff55dd780a169c25e0a75fa99cfe2bf6f4b599daf5b4e13c6"
+  },
+  {
+    "miniatura": "assets/miniaturas/a11_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_11_Zhang_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "580202df92f493c3e41c174d96251ecbd56f603a5d57f71205f20872688cfc4a",
+    "sha256_imagen": "fb28cfa7b38b8b343d4b01394bffbca9a05ad1be9e0e1f196a4711071c13990f"
+  },
+  {
+    "miniatura": "assets/miniaturas/a11_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_11_Zhang_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 18,
+    "ancho": 762,
+    "alto": 1000,
+    "sha256_pdf": "5625762094ff23a80f57a6ac3bf8a904930ad481578bc1209503642f35b11e64",
+    "sha256_imagen": "f2f078d384281a237c8aecaf97493d217c15252ecb5a3e183119f7ae118f43a1"
+  },
+  {
+    "miniatura": "assets/miniaturas/a11_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_11_Zhang_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 18,
+    "ancho": 762,
+    "alto": 1000,
+    "sha256_pdf": "8d9a2e8e29350647edb4f634a1046c1e3d05b044e96796e4b6da9f1315dfed47",
+    "sha256_imagen": "ccc3d61a3dd0281b4c39a24754a685666a5eeafe53e3bc53a9dc079bae93dbea"
+  },
+  {
+    "miniatura": "assets/miniaturas/a12_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_12_Kothapalli_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "6214b95ae07c05604545059c10cd1ace26965b5578dbe47904f09d87798c9ba3",
+    "sha256_imagen": "62383126418792ebf8448e4c0b98a90b76bb0cec6e48163eb31efcd5975f2fb5"
+  },
+  {
+    "miniatura": "assets/miniaturas/a12_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_12_Kothapalli_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 40,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "ed9289416f7a7e1a33224066f73d022e4abef5096c5911703f9b45c718cd2168",
+    "sha256_imagen": "a0a4b3cefc7b179d14f14a865b8ab02261c6d22c82ffdf6feab99c4802379f34"
+  },
+  {
+    "miniatura": "assets/miniaturas/a12_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_12_Kothapalli_2026-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 40,
+    "ancho": 708,
+    "alto": 1000,
+    "sha256_pdf": "fe5f84c5016fe51935465b5ef6049b9550adb97bd3b284d56b88e7d4b2bbb6f8",
+    "sha256_imagen": "c633762939e9452800fbd29c917526cb2be14d5f67d98246e93f41b2ea21e105"
+  },
+  {
+    "miniatura": "assets/miniaturas/a13_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_13_Hsu_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1600,
+    "alto": 1132,
+    "sha256_pdf": "1cdb4d7ef5c9097eae7b2a1de5221a75b78e88869cb84e53f585f48936d47c82",
+    "sha256_imagen": "0dc31520736a5c865b15426f0111047d70230d38939e6566a768810db8225564"
+  },
+  {
+    "miniatura": "assets/miniaturas/a13_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_13_Hsu_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 28,
+    "ancho": 663,
+    "alto": 1000,
+    "sha256_pdf": "d5e2ae2eac3314f51a36b666d43ec92411e03d8108343902754912efe2782dbb",
+    "sha256_imagen": "20c279ef3fd2d8f3c9611f3901799a2fcefa07da55a8b4957efee0ec0af6bbda"
+  },
+  {
+    "miniatura": "assets/miniaturas/a13_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_13_Hsu_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 28,
+    "ancho": 663,
+    "alto": 1000,
+    "sha256_pdf": "fd88c6b131fb6addbd6202844220df514b6c869368b9cee8903732de3526d417",
+    "sha256_imagen": "da298f6dc0ed2d2a40428df422d7c962ed423c36a95a3f0116a0b7ba77fb1372"
+  },
+  {
+    "miniatura": "assets/miniaturas/a14_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_14_Artinger_Kreuzer_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "af690c5f6561232639494caca8f6b3ae2d095f7cc5d32a19d5db24e1bdb93a97",
+    "sha256_imagen": "de0c0cfa7d828d81ab37d4c84a800891a0ac682932978a7f348a550a7cd3a2af"
+  },
+  {
+    "miniatura": "assets/miniaturas/a14_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_14_Artinger_Kreuzer_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 11,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "8396a81cff857ce01b95f114bbda3a84742e54e933f293508fe72721d6dc5c8a",
+    "sha256_imagen": "311bb054ea26e52b9dc3b381dde5447831d6a7288e5382585536aa2923b764d8"
+  },
+  {
+    "miniatura": "assets/miniaturas/a14_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_14_Artinger_Kreuzer_2026-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 11,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "04c66cbb6d6388d447a5ddf432f96f7ee4f5df1b3b6f90471f426a1f63c81890",
+    "sha256_imagen": "84ef68b2bafa51c622bc1f592654ce1c3f4f43686adfd3da0ee5b759fd2fd084"
+  },
+  {
+    "miniatura": "assets/miniaturas/a15_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_15_Abis_Lines_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1600,
+    "alto": 1132,
+    "sha256_pdf": "d11a3830090baaad92893b55a38c97a0cc8971beb752711a0897ef07e2b3c802",
+    "sha256_imagen": "3e564348518cb088c564eaee07e1002b2303fcd9d52373e5a8b9519ecd233a72"
+  },
+  {
+    "miniatura": "assets/miniaturas/a15_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_15_Abis_Lines_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 35,
+    "ancho": 750,
+    "alto": 1000,
+    "sha256_pdf": "9730ccf08e69909c109901ddc51e71978dfa7d2ed16f55450357536b22eab40f",
+    "sha256_imagen": "bafc85e8b70064d22b6af8f46b8a5f7c61b2e17acee4633f8e7db641ce37b005"
+  },
+  {
+    "miniatura": "assets/miniaturas/a15_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_15_Abis_Lines_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 35,
+    "ancho": 750,
+    "alto": 1000,
+    "sha256_pdf": "d1791574b7c09849ae403c7f2a58b7a0ca8d05caf906c762cdf5c4969a720eff",
+    "sha256_imagen": "666e592162c5e84d0089c8dad96035a6aae8528230944b08d2bf2957df67bdf9"
+  },
+  {
+    "miniatura": "assets/miniaturas/a16_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_16_Gantchev_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "0acc3d75d66c9a16c250360b05da93cbd9e52cea76219dae2ff942055ac4bf45",
+    "sha256_imagen": "7c301508289385c781ce0ef23e562b58a3e787c13f02350835e020f612ab7377"
+  },
+  {
+    "miniatura": "assets/miniaturas/a16_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_16_Gantchev_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 22,
+    "ancho": 750,
+    "alto": 1000,
+    "sha256_pdf": "974b03637d2a1472467886accc1c109724a8ca87396c7f7ecd6e74bccb4473d7",
+    "sha256_imagen": "dd969a09048570b253ab068f0e9aaadfe21b9ad75113164e767c231b03fa0d08"
+  },
+  {
+    "miniatura": "assets/miniaturas/a16_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_16_Gantchev_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 22,
+    "ancho": 750,
+    "alto": 1000,
+    "sha256_pdf": "130f17dd22be870c0b9e63903b5c89eca4bc5704ffa77001fe04a96dada0e484",
+    "sha256_imagen": "d3599d392111e6bd843310866380d61f9ad94c8ac5b3c66ddf9abc4c294cdb49"
+  },
+  {
+    "miniatura": "assets/miniaturas/a17_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_17_Fleta_Asin_Munoz_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "1db8467c7062d473bd0787c076879193b2774c87909793f7fe6e7834ba75a33a",
+    "sha256_imagen": "9a1733c7654586d6414a467457814a18b83fd13c699f7e8535dc15e30818cc6d"
+  },
+  {
+    "miniatura": "assets/miniaturas/a17_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_17_Fleta_Asin_Munoz_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 25,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "7b6127dfabc95f0cac5e1ddeb66dbc0831717710a8dc1780f697809e9bb454fc",
+    "sha256_imagen": "87ddda27da1cc7c97afcf105acf5d4a955eb8b1fea3ec77cbf2027f8bae17c89"
+  },
+  {
+    "miniatura": "assets/miniaturas/a17_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_17_Fleta_Asin_Munoz_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 25,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "38c8415c519f13eba888c5b2d1aa163d79bdd5af1eaad5e964d7192c8dd71d64",
+    "sha256_imagen": "7afad637048075b9e78b8cf07b91fa46a664e0e4c760161b0054eb8ef93ebd1e"
+  },
+  {
+    "miniatura": "assets/miniaturas/a18_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_18_Fleta_Asin_Munoz_2023.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "46c076d7675d8457fe3fa3b22a0692ee46f072181ee0fc637c88066737883f05",
+    "sha256_imagen": "f2970b08285acf37213d767777400745328ec9a120d445b850444f8fe499d1a7"
+  },
+  {
+    "miniatura": "assets/miniaturas/a18_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_18_Fleta_Asin_Munoz_2023.pdf",
+    "pagina": 1,
+    "paginas_pdf": 11,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "90491405b2d5e5b8ed0d9d27bb8b874dd39fb59d67e11bcfe4e04edcbe199db5",
+    "sha256_imagen": "13cb76db78ff7737504f5db8b39e4b80846b171bae49950f6b88379ad1b1bf04"
+  },
+  {
+    "miniatura": "assets/miniaturas/a18_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_18_Fleta_Asin_Munoz_2023-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 11,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "26a7c1cf07f8aeacf703017d8fd8376099e37bd9a1ad6db3858196dba0bb183f",
+    "sha256_imagen": "5b0aa0e5039e2973424f2667a305a9162aa3fe3865f057fc4d6f6151e130e48c"
+  },
+  {
+    "miniatura": "assets/miniaturas/a19_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_19_Nguyen_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "e5b528517c46abc2bb1c30fb50c094c4103093329aecdf0cb4e50fbf7658c5d3",
+    "sha256_imagen": "d2387cae2e0ed49a323effc0d5c8fe26e33ef5d7af031849b5395626e1e2c8c2"
+  },
+  {
+    "miniatura": "assets/miniaturas/a19_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_19_Nguyen_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 11,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "6496de668666f9315b28d8532f263e942b99387f69651c4cdbb603ba46b824da",
+    "sha256_imagen": "d0c65a44182b5b5b5d0b48764ce4126b5efd0d40dc2abe01efb667e92c7487b2"
+  },
+  {
+    "miniatura": "assets/miniaturas/a19_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_19_Nguyen_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 11,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "25ffb27d4db95158e82804fece6bec3d9422b072e128ec1fe81273ed9ebd6122",
+    "sha256_imagen": "ba9e14d99fd4bd3f19286daaa69b6fd5ed9231809dd20e2d325123eebb638126"
+  },
+  {
+    "miniatura": "assets/miniaturas/a20_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_20_Liu_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "3b282b6d8a2b3e8abe11e88dcb1d9dbf8828f7b6ccb351e4c6f9113d161f88af",
+    "sha256_imagen": "3c8e88bed35bda597af24e4e621d2c6807d6dce7defc0a58eb6c3111298a09ac"
+  },
+  {
+    "miniatura": "assets/miniaturas/a20_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_20_Liu_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 21,
+    "ancho": 773,
+    "alto": 1000,
+    "sha256_pdf": "15cfc80e1809505129ad424cc3e285d3a5071bd5727c2367e29b15b2e0d02e20",
+    "sha256_imagen": "e5b107ae2797247bcbee97c989efb48ad09148336d1045c68551ef66d5de41b3"
+  },
+  {
+    "miniatura": "assets/miniaturas/a20_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_20_Liu_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 21,
+    "ancho": 773,
+    "alto": 1000,
+    "sha256_pdf": "6f3015f5d77d61186c41f3f74712a082326fc00ab0e01f4b03ec69ac49caed77",
+    "sha256_imagen": "89fac074fde024a7a90d908c006ef011839fe97dcc74c083e0a7d3865c6c6133"
+  },
+  {
+    "miniatura": "assets/miniaturas/a21_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_21_Duran_Santomil_2023.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "3aa16ec4fb9d7bb35677747932b1109663f250de78bc685109da7f0f10b1e7b0",
+    "sha256_imagen": "6394376a8bb0c08a38d774c78c34ee15fea0ed5ce6e596c5f2dcb50eeb60041d"
+  },
+  {
+    "miniatura": "assets/miniaturas/a21_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_21_Duran_Santomil_2023.pdf",
+    "pagina": 1,
+    "paginas_pdf": 8,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "29299302568a7c504f949cb4efbba412aae3726ff1f87dd25d9642ab99271a0d",
+    "sha256_imagen": "48706548102daa71a1dd22e4792d562396834a67b3c6836fb0d45488102cff24"
+  },
+  {
+    "miniatura": "assets/miniaturas/a21_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_21_Duran_Santomil_2023-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 8,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "2c74ce802c924d7f4cd46cbeef1434e70dd7f4513ee83f4ff49d10bca3744cb1",
+    "sha256_imagen": "9da3e88374030603ae312d7ccbeb659a239ac5a7d15c682d761939c866f69ad1"
+  },
+  {
+    "miniatura": "assets/miniaturas/a22_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_22_Tolikas_Callonnec_2023.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "33ffda0f26c10be6d709ad588226bea220fe4b61f0abdf49033a5804174afec4",
+    "sha256_imagen": "6e0a0afaac66ab0311ef95860896f51c3b761240af9a30c40d21c1b77d992098"
+  },
+  {
+    "miniatura": "assets/miniaturas/a22_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_22_Tolikas_Callonnec_2023.pdf",
+    "pagina": 1,
+    "paginas_pdf": 23,
+    "ancho": 696,
+    "alto": 1000,
+    "sha256_pdf": "9e580ce24062b9eedab8b68106acd498f9ed386aa82056f818fc3c8259e20474",
+    "sha256_imagen": "5f6f9e0f7e0e5275243cc703deca6c4e47a3481b962bb9c385cc97dc87ffa8d4"
+  },
+  {
+    "miniatura": "assets/miniaturas/a22_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_22_Tolikas_Callonnec_2023-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 23,
+    "ancho": 696,
+    "alto": 1000,
+    "sha256_pdf": "02598c6a836ce31ab96ad5d9c9056f8a7864f3ee868855cf4bc9cb9d123fe75a",
+    "sha256_imagen": "6e53507e31c5324a12138ca3cfa7092d5da17a029081fb165ffb98fb11f3c609"
+  },
+  {
+    "miniatura": "assets/miniaturas/a23_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_23_Matallin_Mingo_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1600,
+    "alto": 1132,
+    "sha256_pdf": "9c7208181c13427d40487598382edcff6ac45ecaaddc0f049978c76cef333ddf",
+    "sha256_imagen": "b7d41ba7ebc37792d279e1916c626825829a1fac938aca13affcac4fb8bda13c"
+  },
+  {
+    "miniatura": "assets/miniaturas/a23_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_23_Matallin_Mingo_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 8,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "2bc250cbda195f5c0725092897eeb93cdf91f636637023c9279aa53685b17996",
+    "sha256_imagen": "fea8323dc6e65cd8c4b067ed10705f3be5fa4a03d0302eff5e524c3aa7bae1e5"
+  },
+  {
+    "miniatura": "assets/miniaturas/a23_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_23_Matallin_Mingo_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 8,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "4027bf4a9964047b1fc70ec10a48664969b0a93e053d2ac975bcc8090c406a74",
+    "sha256_imagen": "38dc989de6d9ba7bdc3d59105d142b40ad5dfd39fdaa0dd8fafa4273734f244d"
+  },
+  {
+    "miniatura": "assets/miniaturas/a24_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_24_Jiao_Sarkissian_Schumacher_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "5a5401902ce380f688a482d272dfa582d3d4ea380c17a3d0325aa0bafe3142b4",
+    "sha256_imagen": "d428714b4cfaa4fc7278d63b47c11868f4247f5764878b7c066cd55f56929edc"
+  },
+  {
+    "miniatura": "assets/miniaturas/a24_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_24_Jiao_Sarkissian_Schumacher_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 20,
+    "ancho": 750,
+    "alto": 1000,
+    "sha256_pdf": "dbf706820f9be6324dc0494d352d4a9ae839f85453e27d6877a3c17c87457e8a",
+    "sha256_imagen": "eaf9afcb0d2dddda73719c7017159571ab9a933e57914e0df4d56fa2e7955704"
+  },
+  {
+    "miniatura": "assets/miniaturas/a24_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_24_Jiao_Sarkissian_Schumacher_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 20,
+    "ancho": 750,
+    "alto": 1000,
+    "sha256_pdf": "249d46c01ffb97cfd61c82b5e9b6606815985d7d45224ba70ae6824c5b7d3e47",
+    "sha256_imagen": "ee0328a08ff7b7967083fbc881240e937910af3618557ee5363a3d0e103b15ed"
+  },
+  {
+    "miniatura": "assets/miniaturas/a25_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_25_Jiao_Karolyi_Ng_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1600,
+    "alto": 1132,
+    "sha256_pdf": "64b060bdfdef97f0323c82f1ce6d7018bc5f1ad3a927f711e65e03644a08cbac",
+    "sha256_imagen": "e9e1a2b3a0a3184eaf7c2b0ca9b8e6579dab6a92eb267bb5efecaad7750cc3ff"
+  },
+  {
+    "miniatura": "assets/miniaturas/a25_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_25_Jiao_Karolyi_Ng_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 33,
+    "ancho": 663,
+    "alto": 1000,
+    "sha256_pdf": "3135e83547bfa181852616de4c1ac88a62b7ede309cd8a383b45c50684a86130",
+    "sha256_imagen": "fb2a165c8384cd18ddee57269669b584bf818d0ce0218c90b46c4b42a2774979"
+  },
+  {
+    "miniatura": "assets/miniaturas/a25_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_25_Jiao_Karolyi_Ng_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 33,
+    "ancho": 663,
+    "alto": 1000,
+    "sha256_pdf": "80a5d2d0eb08d1136946ed377f5f15852603d35361ab056d87bbb742adcc6efb",
+    "sha256_imagen": "746029c521347727fd51c5aa9cb3700c0cf6499a55aeedc0e30285e45af66998"
+  },
+  {
+    "miniatura": "assets/miniaturas/a26_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_26_Evans_Gil_Bazo_Lipson_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "122d20b2a4ad0d63de488adca29fdd6dd897b425d29cd6894ab95e392dc590bb",
+    "sha256_imagen": "d994d90e544b3e0b1d87c776b63f295366127a6570917c4c64d7d21e1b5d8073"
+  },
+  {
+    "miniatura": "assets/miniaturas/a26_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_26_Evans_Gil_Bazo_Lipson_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 27,
+    "ancho": 696,
+    "alto": 1000,
+    "sha256_pdf": "23a883244bbce863ca76e640a3993fe99ea342c376ab35817691c5e12fefb246",
+    "sha256_imagen": "f73df0167fd0bb867efec1579805f001a6df9d32da373fffa095237b1540bbd8"
+  },
+  {
+    "miniatura": "assets/miniaturas/a26_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_26_Evans_Gil_Bazo_Lipson_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 27,
+    "ancho": 696,
+    "alto": 1000,
+    "sha256_pdf": "a621972557d3ba0017fa4482c97fcc8af88acc427497fe06d136f2136738af50",
+    "sha256_imagen": "cfb2f9216b56e3f235620e328dd6bc07a3fbec4fb7ef42b85bba3530b1e965a3"
+  },
+  {
+    "miniatura": "assets/miniaturas/a27_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_27_Van_Binsbergen_Kim_Kim_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "828c2e5b4d3a34fb2682f07a61f2ee7812836e7c77725290353202312c68ce0e",
+    "sha256_imagen": "4536a9612166118ff69edc6e3da717b49fbb48e2e27e721562626687a4a10e5a"
+  },
+  {
+    "miniatura": "assets/miniaturas/a27_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_27_Van_Binsbergen_Kim_Kim_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 36,
+    "ancho": 663,
+    "alto": 1000,
+    "sha256_pdf": "90281252d23cbf18b78fc80eb49006306114e88fe763997f268be0d6c6a2949c",
+    "sha256_imagen": "b3e9373ae700614f74cdcd9cf7544234786ca6e53bd6130aa05a7975c0adf5b2"
+  },
+  {
+    "miniatura": "assets/miniaturas/a27_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_27_Van_Binsbergen_Kim_Kim_2026-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 36,
+    "ancho": 663,
+    "alto": 1000,
+    "sha256_pdf": "46441687654ba836645fa8cafa99c675aa644976cf9f23ca5579b880daa2af69",
+    "sha256_imagen": "82057c6b75e5c661b90b8951a41faa907dada64c72ef6503195d54f8986b13fb"
+  },
+  {
+    "miniatura": "assets/miniaturas/a28_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_28_Charoenwong_Ni_Ye_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "5a84f594a5f2cc11fe395601c4fe36eba060cdff0d49b64ddb710cd6ec723cb8",
+    "sha256_imagen": "30189d96e0c40e78a70308c3fd80c513fbeb0d58c61c6aade8f40dcc25db36ba"
+  },
+  {
+    "miniatura": "assets/miniaturas/a28_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_28_Charoenwong_Ni_Ye_2026.pdf",
+    "pagina": 1,
+    "paginas_pdf": 38,
+    "ancho": 663,
+    "alto": 1000,
+    "sha256_pdf": "04be1607bfa3b025ff7bd7931578dbd3d3e0fa17689507692825d2ab83aaa158",
+    "sha256_imagen": "4ac2807295c79fd45ab6b5335d4b313b929dac3bb7308a843d517ecc11fab32a"
+  },
+  {
+    "miniatura": "assets/miniaturas/a28_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_28_Charoenwong_Ni_Ye_2026-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 38,
+    "ancho": 663,
+    "alto": 1000,
+    "sha256_pdf": "c17ced8f7e3897843e9a1171920878db233c26c779bcffe143459d29067a662d",
+    "sha256_imagen": "f9105a3e999e717fd1b648d74ddd2d3f8d00bb2502246663bf20f69e7b990b83"
+  },
+  {
+    "miniatura": "assets/miniaturas/a29_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_29_Alemany_Arago_Salvador_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "90fdb015ae309695ac517f048ef95e68f0eef3ec370cf89de01671063a6149b8",
+    "sha256_imagen": "d2c7f832281e723cf184df9fa7daa32df9472aa6afebddb6a9f0a3199766fd0d"
+  },
+  {
+    "miniatura": "assets/miniaturas/a29_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_29_Alemany_Arago_Salvador_2025.pdf",
+    "pagina": 1,
+    "paginas_pdf": 13,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "2ca308ce7cb5173c1a61b7c4f8235f4e5ea9c43a142e5f10baa5bacf02cf8a3d",
+    "sha256_imagen": "0297af68905a5a983f100d2e7f317e57f393694928b42dba803dc60c36570f6a"
+  },
+  {
+    "miniatura": "assets/miniaturas/a29_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_29_Alemany_Arago_Salvador_2025-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 13,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "29d272d12f3a9d429e6c1c93113dfcb7c6495929176988a03c7aa28315d2578d",
+    "sha256_imagen": "ae6c9f697dd1460952df5985ea5c26fef2b5389674f417c4aa58f3c552e6832a"
+  },
+  {
+    "miniatura": "assets/miniaturas/a30_poster_pdf.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Posters de articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Poster_30_Lorimer_Van_Schalkwyk_Szczygielski_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 1,
+    "ancho": 1132,
+    "alto": 1600,
+    "sha256_pdf": "368b5baa7ec81d188d9790928af5d03a49ba842f640ca124340c570743f43d26",
+    "sha256_imagen": "d03f2ee509af74f7fbb1b501fe523567efac119e9893662c4d551b78697274ca"
+  },
+  {
+    "miniatura": "assets/miniaturas/a30_articulo_en.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_30_Lorimer_Van_Schalkwyk_Szczygielski_2024.pdf",
+    "pagina": 1,
+    "paginas_pdf": 13,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "a4b00f871dae8e07b92a7233e0abf6536d6a5cb518ce372ed97c3eba3127b59c",
+    "sha256_imagen": "75169594e25f67e5535dc255eaa11e7cf21d66e5fe9ec6691cf7b69ccb77cf62"
+  },
+  {
+    "miniatura": "assets/miniaturas/a30_traduccion_es.jpg",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Articulos traducidos al español Amy Pamela Guadalupe Cordova/Amy_Pamela_Guadalupe_Cordova_Articulo_30_Lorimer_Van_Schalkwyk_Szczygielski_2024-only-translated.pdf",
+    "pagina": 1,
+    "paginas_pdf": 13,
+    "ancho": 733,
+    "alto": 1000,
+    "sha256_pdf": "71e1d26decb577da44a6bcd302b9bcac7d2e20726b49b4813536a3f442228a36",
+    "sha256_imagen": "ac7c76140f3a29f843b3e828449d7216003a82df11d568cdbe5ea79b23193c22"
+  }
+]

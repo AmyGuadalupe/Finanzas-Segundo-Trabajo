@@ -1,11 +1,5 @@
-# Carpeta de recursos visuales
+# Recursos visuales reales
 
-Coloque aquí, con estos nombres exactos, los recursos que debe entregar la autora:
+El escudo institucional procede del proyecto Typst del journal. Las 94 miniaturas se obtuvieron de la primera página de los PDF del commit `12448ca`, sin recortes; el manifiesto registra las rutas y los SHA-256. Las vistas de artículos y traducciones se muestran bajo demanda en sus fichas. La revisión de licencias de redistribución sigue pendiente; la disponibilidad en GitHub no acredita autorización.
 
-- `escudo_uncp.png` (escudo institucional oficial)
-- `foto_autora.jpg` (fotografía de la autora)
-- Miniaturas de los pósteres: `poster_01.png` … `poster_30.png`
-- Miniaturas de los productos principales: `journal.png`, `poster_principal.png`, `presentacion.png`
-
-Mientras un archivo no exista, el portal muestra un espacio reservado rotulado; no se generan imágenes ficticias.
-Los nombres también se pueden cambiar en `config/portal.json` y `config/documentos.json`.
+La foto de la autora (`assets/foto_autora.jpg`) fue proporcionada por la autora el 29 de noviembre de 2026. Se conserva la imagen completa, sin recortes ni retoques, con metadatos EXIF retirados.

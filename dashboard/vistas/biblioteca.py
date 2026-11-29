@@ -151,6 +151,9 @@ def ficha(id_: str) -> None:
                 ("Objetivo", a.get("objetivo")), ("Método", a.get("datos_metodologia")),
                 ("Resultados", a.get("resultados")), ("Contribución", a.get("aporte")),
                 ("Referencia APA", a.get("referencia_apa"))])
+            miniatura = pc.ruta_asset(a.get("miniatura", ""))
+            if miniatura:
+                st.image(str(miniatura), caption="Póster bibliográfico · página completa", width="stretch")
             st.markdown(f"<div class='fm-bloque'>{pares}</div>", unsafe_allow_html=True)
         with c[1]:
             st.markdown(f"<div class='fm-bloque'>{_par('DOI', a.get('doi', ''))}</div>", unsafe_allow_html=True)
@@ -167,6 +170,10 @@ def ficha(id_: str) -> None:
                     if doi_url:
                         st.link_button("Consultar fuente editorial", doi_url, width="stretch")
                     continue
+                if clave in ("articulo_en", "traduccion_es"):
+                    vista = pc.ruta_asset(registro.get("miniatura", ""))
+                    if vista and st.checkbox(f"Vista previa · {nombre}", key=f"prev_{a['id']}_{clave}"):
+                        st.image(str(vista), caption="Primera página del PDF", width="stretch")
                 vis = registro.get("visualizacion_url", "")
                 if formato == "PDF" and pc.es_url(vis):
                     st.link_button(f"Abrir {nombre.lower()}", vis, width="stretch")
