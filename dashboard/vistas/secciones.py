@@ -59,6 +59,8 @@ def _tabla_pct(df: pd.DataFrame, cols_pct: list[str]) -> pd.DataFrame:
 
 
 def resultados() -> None:
+    with st.expander("Lectura e interpretación de los resultados del journal", expanded=True):
+        _bloques("resultados")
     proy = cargas.proyecto()
     if proy is None:
         return
@@ -157,6 +159,8 @@ def metodos() -> None:
     proy = cargas.proyecto()
     st.markdown("**Flujo de trabajo de la investigación**")
     _flujo()
+    with st.expander("Síntesis metodológica del journal", expanded=True):
+        _bloques("metodos")
     st.caption("Fuente: README y scripts del proyecto (carpeta N.º 3). Despliega cada apartado.")
     with st.expander("Diseño de investigación", expanded=True):
         st.markdown("Diseño **observacional, longitudinal, de panel balanceado**. Compara el desempeño ajustado por riesgo de fondos mutuos peruanos por tipo y moneda. "
@@ -184,7 +188,7 @@ def metodos() -> None:
                     "se respetan `robots.txt`, un User-Agent identificable y pausas de 1,5 s; ante rechazo explícito se detiene el acceso. Los PDF originales se conservan intactos, "
                     "con su URL, fecha, código HTTP y SHA-256. Lectura con PyMuPDF (formatos anteriores a diciembre de 2022) y pdfplumber (formatos modernos).")
         st.warning(pc.portal()["nota_fuentes"] + " El intento de rastreo de la SMV fue rechazado (HTTP 418) y está documentado en `incidencias_fuente.md`. "
-                   "No consta en la documentación una autorización docente escrita de sustitución de fuente.", icon=":material/info:")
+                   "El journal informa aceptación docente de la fuente y frecuencia alternativas; la autorización escrita no está disponible para verificación independiente.", icon=":material/info:")
     with st.expander("Limpieza y tratamiento de datos"):
         st.markdown("- Rentabilidades publicadas en porcentaje convertidas a decimal; se excluyen retornos no numéricos o inferiores a −100 %, cuotas no positivas y administradoras no identificadas (los excluidos y duplicados conflictivos se documentan).\n"
                     "- **Interpolación geométrica** solo en huecos interiores de 1 a 3 meses (`imputado = 1`, `archivo = INTERPOLACION`); nunca antes del inicio ni después del último registro.\n"

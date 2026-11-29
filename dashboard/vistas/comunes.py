@@ -64,14 +64,17 @@ def bloque(titulo: str, texto: str, origen: str = "") -> None:
         )
 
 
-def descarga_repositorio(etiqueta: str, url: str, ruta: str, clave: str) -> None:
+def descarga_repositorio(etiqueta: str, url: str, ruta: str, clave: str, nombre_descarga: str = "") -> None:
     """Descarga los bytes del repositorio local si existen; enlace directo como respaldo."""
-    from pathlib import Path
     raiz = pc.DIR.parent.resolve()
     archivo = (raiz / ruta).resolve() if ruta else None
     if archivo and raiz in archivo.parents and archivo.is_file():
-        st.download_button(etiqueta, data=archivo.read_bytes(), file_name=archivo.name,
-                           mime=mimetypes.guess_type(archivo.name)[0] or "application/octet-stream",
-                           key=clave, width="stretch")
+        nombre = nombre_descarga or archivo.name
+        st.download_button(etiqueta, data=archivo.read_bytes(), file_name=nombre,
+                           mime=mimetypes.guess_type(nombre)[0] or "application/octet-stream",
+                           key=clave, width="stretch", on_click="ignore")
+        st.caption(nombre)
     elif pc.es_url(url):
         st.link_button(etiqueta + " (archivo en GitHub)", url, width="stretch")
+        if nombre_descarga:
+            st.caption("Descarga directa desde GitHub: el navegador puede conservar el nombre del repositorio.")

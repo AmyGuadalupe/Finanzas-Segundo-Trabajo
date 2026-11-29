@@ -1,34 +1,239 @@
 {
-  "instrucciones": "Cada bloque tiene 'texto' (Markdown) y 'origen'. Origen 'proyecto' = extraído de la documentación entregada (README, diccionario, tablas); 'journal' = texto definitivo del journal. Un bloque con texto vacío se muestra como pendiente. Al incorporar el journal, reemplace 'texto' y cambie 'origen' a 'journal'.",
+  "instrucciones": "Contenido extraído y adaptado del journal definitivo (fuente Typst publicada, secciones 01, 02, 03, 05 y 06). Se conservan las citas en formato autor-año y las magnitudes originales; los encabezados siguen la navegación del portal. No se añaden resultados ni referencias.",
   "introduccion": [
-    {"clave": "contexto", "titulo": "Contextualización del mercado peruano de fondos mutuos", "origen": "", "texto": ""},
-    {"clave": "problema", "titulo": "Planteamiento del problema", "origen": "", "texto": ""},
-    {"clave": "justificacion", "titulo": "Justificación de la investigación", "origen": "", "texto": ""},
-    {"clave": "pregunta", "titulo": "Pregunta de investigación", "origen": "", "texto": ""},
-    {"clave": "objetivo_general", "titulo": "Objetivo general", "origen": "proyecto", "texto": "Comparar el desempeño ajustado por riesgo de los fondos mutuos peruanos por tipo y moneda."},
-    {"clave": "objetivos_especificos", "titulo": "Objetivos específicos", "origen": "proyecto", "texto": "1. Construir un panel mensual a partir de boletines publicados y series del BCRP.\n2. Medir rentabilidad, volatilidad y Sharpe anualizados por denominación/serie y resumir sus distribuciones por categoría.\n3. Estimar la asociación de tres factores con la rentabilidad mensual y examinar la sensibilidad de la inferencia.\n4. Comparar el exceso de rentabilidad y el Sharpe de grupos en ventanas comunes, declarando las limitaciones."},
-    {"clave": "delimitacion", "titulo": "Delimitación temporal y temática", "origen": "proyecto", "texto": "Diseño observacional, longitudinal, de panel balanceado: **66 fondos-series** observados durante **61 meses comunes** (agosto de 2020 a agosto de 2025), con **4 026 observaciones** en cinco categorías (Deuda, Acciones, Mixtos, Flexibles y Fondos de fondos). La unidad es el fondo-serie homologado por administradora, denominación y moneda; no es un identificador registral de la SMV. ETF y Estructurados se describen aparte, fuera del panel balanceado."}
+    {
+      "clave": "resumen",
+      "titulo": "Resumen del journal",
+      "origen": "journal",
+      "texto": "El estudio compara el desempeño ajustado al riesgo de cinco tipos de fondos mutuos peruanos de agosto de 2020 a agosto de 2025 con un panel mensual balanceado de 66 series y 4 026 observaciones, construido con la descarga programática de los boletines de la Asociación de Administradoras de Fondos y la interfaz de programación de BCRPData; la razón de Sharpe usa la tasa interbancaria de cada moneda como referencia y la inferencia combina errores agrupados por serie y mes, contrastes con corrección de Holm y remuestreo por bloques. Los fondos de acciones obtienen la razón de Sharpe mediana más alta en soles (0,42) y en dólares (0,44), aunque ninguna prueba sostiene que superen a los fondos de deuda, y los flexibles rinden menos que estos en ambas monedas; la variación del tipo de cambio es la única asociación robusta con la rentabilidad mensual (β = −0,343, *p* = ,009).\n\n**Palabras clave:** fondos mutuos, razón de Sharpe, riesgo cambiario, datos de panel, errores agrupados, Perú."
+    },
+    {
+      "clave": "contexto",
+      "titulo": "Contextualización del mercado peruano de fondos mutuos",
+      "origen": "journal",
+      "texto": "El fondo mutuo reúne el ahorro de muchos partícipes en una cartera administrada por profesionales y abre al pequeño inversionista mercados que, por costo o por escala, le resultarían, inaccesibles. Esa puerta común no vuelve equivalentes a los productos, porque un fondo de deuda de corto plazo y uno de acciones internacionales difieren en horizonte, moneda, liquidez y fuente de riesgo; ordenarlos por su rentabilidad nominal confunde la recompensa con la exposición que la produce.\n\nLa comparación despierta un interés particular en el Perú, donde las administradoras, ofrecen series en soles y en dólares dentro de categorías con políticas de inversión muy distintas. La rentabilidad mensual que difunden los boletines del sector es un dato observable; su lectura económica, en cambio, exige situarla frente a la volatilidad, al costo de oportunidad de cada moneda y a la variación del tipo de cambio que enfrenta el partícipe."
+    },
+    {
+      "clave": "problema",
+      "titulo": "Planteamiento del problema",
+      "origen": "journal",
+      "texto": "La literatura internacional reciente ofrece herramientas para esa comparación, pero su evidencia procede sobre todo de bases extensas de Estados Unidos, Europa, China e India (Huang et al., 2026; Hsu et al., 2025; Malhotra et al., 2024; Zhang et al., 2024). En mercados pequeños y bimonetarios como el peruano, el número reducido de series por categoría y la ausencia de una base pública consolidada frenan la aplicación directa de esos métodos, de modo que la comparación local suele quedarse en ordenamientos nominales sin medida de incertidumbre.\n\nLos obstáculos empíricos son tres y condicionan cada decisión del método: la cobertura, porque los boletines cambian de formato y las series cambian de nombre; el tratamiento, porque un mes sin publicación no equivale a un retorno nulo; y la inferencia, porque el tipo de cambio, varía una sola vez por mes para todas las series. Un panel de miles de filas no contiene, por tanto, miles de perturbaciones cambiarias independientes, y la precisión aparente de los errores clásicos puede inducir conclusiones equivocadas (Petersen, 2009)."
+    },
+    {
+      "clave": "justificacion",
+      "titulo": "Justificación y contribución",
+      "origen": "journal",
+      "texto": "La contribución del estudio es aplicada y verificable. El trabajo traza la cadena completa, que va de la solicitud de cada documento a las tablas finales, separa los valores publicados de los interpolados o acotados y somete la comparación de Sharpe a contrastes con corrección por multiplicidad y a remuestreo, de manera que el ordenamiento descriptivo queda acompañado, por su incertidumbre."
+    },
+    {
+      "clave": "pregunta",
+      "titulo": "Pregunta de investigación",
+      "origen": "journal",
+      "texto": "La pregunta que articula el trabajo es si las diferencias en la razón de Sharpe entre tipos de fondo, en particular la posición destacada de los fondos de acciones, resisten la incertidumbre estadística cuando se consideran la moneda, la volatilidad previa y el ciclo cambiario."
+    },
+    {
+      "clave": "objetivo_general",
+      "titulo": "Objetivo general",
+      "origen": "journal",
+      "texto": "Comparar el desempeño ajustado al riesgo de los fondos mutuos peruanos según su tipo y su moneda de agosto de 2020 a agosto de 2025."
+    },
+    {
+      "clave": "objetivos_especificos",
+      "titulo": "Objetivos específicos",
+      "origen": "journal",
+      "texto": "Los objetivos específicos trazan la ruta del análisis: describir la construcción y la cobertura del panel, cuantificar la rentabilidad, la volatilidad y la razón de Sharpe por tipo y moneda, contrastar el exceso de rentabilidad de cada tipo frente a los fondos de deuda y estimar la asociación de la rentabilidad mensual con la volatilidad de los doce meses previos, la variación cambiaria y la rentabilidad rezagada. El estudio no busca identificar un efecto causal del tipo de cambio ni recomendar un fondo comercial concreto, sino ordenar la evidencia con su grado de incertidumbre."
+    },
+    {
+      "clave": "delimitacion",
+      "titulo": "Delimitación temporal y temática",
+      "origen": "proyecto",
+      "texto": "Diseño observacional, longitudinal, de panel balanceado: **66 fondos-series** observados durante **61 meses comunes** (agosto de 2020 a agosto de 2025), con **4 026 observaciones** en cinco categorías (Deuda, Acciones, Mixtos, Flexibles y Fondos de fondos). La unidad es el fondo-serie homologado por administradora, denominación y moneda; no es un identificador registral de la SMV. ETF y Estructurados se describen aparte, fuera del panel balanceado."
+    }
   ],
   "marco_teorico": [
-    {"clave": "conceptualizacion", "titulo": "Conceptualización de los fondos mutuos", "origen": "", "texto": ""},
-    {"clave": "tipos", "titulo": "Tipos de fondos", "origen": "", "texto": ""},
-    {"clave": "portafolios", "titulo": "Teoría de portafolios", "origen": "", "texto": ""},
-    {"clave": "rentabilidad_riesgo", "titulo": "Relación entre rentabilidad y riesgo", "origen": "", "texto": ""},
-    {"clave": "persistencia", "titulo": "Persistencia de la rentabilidad", "origen": "", "texto": ""}
+    {
+      "clave": "conceptualizacion",
+      "titulo": "Conceptualización de los fondos mutuos",
+      "origen": "journal",
+      "texto": "El fondo mutuo reúne el ahorro de muchos partícipes en una cartera administrada por profesionales y abre al pequeño inversionista mercados que, por costo o por escala, le resultarían, inaccesibles. Esa puerta común no vuelve equivalentes a los productos, porque un fondo de deuda de corto plazo y uno de acciones internacionales difieren en horizonte, moneda, liquidez y fuente de riesgo; ordenarlos por su rentabilidad nominal confunde la recompensa con la exposición que la produce."
+    },
+    {
+      "clave": "tipos",
+      "titulo": "Clasificación de los fondos del estudio",
+      "origen": "journal",
+      "texto": "La clasificación por tipo reproduce los encabezados de los boletines. El panel incluye Deuda, Acciones, Mixtos, Flexibles y Fondo de fondos, en soles y dólares. Las categorías ETF y Estructurados, presentes en el universo observado, no alcanzaron la cobertura exigida en la ventana común y quedan fuera del panel."
+    },
+    {
+      "clave": "portafolios",
+      "titulo": "Riesgo, rentabilidad y diversificación",
+      "origen": "journal",
+      "texto": "La teoría moderna de la cartera, formulada por Markowitz (1952), sostiene que el inversionista racional no elige activos por su rentabilidad esperada aislada, sino combinaciones que ofrecen el menor riesgo para cada nivel de rendimiento. La diversificación nutre ese resultado porque la varianza de una cartera depende de las covarianzas entre sus componentes y no solo de la volatilidad individual de cada activo:\n\n$$\n\\sigma_p^2=\\sum_{i=1}^{n}\\sum_{j=1}^{n}w_i w_j\\sigma_{ij}\n$$\n\nLa ecuación de varianza de cartera expresa la varianza de una cartera con $n$ activos, donde $w_i$ es la proporción invertida en el activo $i$ y $\\sigma_{ij}$ la covarianza entre los rendimientos de los activos $i$ y $j$, que coincide con la varianza cuando $i = j$. El fondo mutuo materializa esa lógica para el pequeño ahorrista, ya que la cartera colectiva diluye el riesgo específico de cada emisor que una inversión individual concentraría.\n\nEl modelo de valoración de activos de capital de Sharpe (1964) llevó la idea al equilibrio del mercado y concluyó que solo el riesgo sistemático, el que no desaparece con la diversificación, recibe una prima de rentabilidad. Jensen (1968) trasladó ese marco a la evaluación de fondos al medir su rendimiento anormal frente al mercado y encontró que los fondos estadounidenses de 1945 a 1964 no superaban, en promedio, a una estrategia pasiva comparable.\n\nLa herencia de ambos trabajos anticipa una consecuencia relevante para el presente estudio: la volatilidad total de un fondo no tiene por qué asociarse con una mayor rentabilidad, porque una parte de ella es diversificable y no recibe compensación. La comparación entre tipos de fondo requiere, en consecuencia, una medida que relacione la rentabilidad con el riesgo efectivamente soportado."
+    },
+    {
+      "clave": "rentabilidad_riesgo",
+      "titulo": "La razón de Sharpe y sus límites",
+      "origen": "journal",
+      "texto": "La razón de Sharpe nació como medida del desempeño de los fondos mutuos bajo el nombre de razón de recompensa a variabilidad (Sharpe, 1966) y fue reformulada después como el cociente entre el rendimiento diferencial medio y su desviación estándar (Sharpe, 1994). Su atractivo emana de la sencillez, pues expresa cuánto exceso sobre una referencia obtiene el inversionista por cada unidad de variabilidad soportada:\n\n$$\nSR_i=\\frac{\\overline{r_{it}-r_{ft}}}{s(r_{it}-r_{ft})}\n$$\n\nLos términos de la ecuación de Sharpe se definen así: $r_{it}$ es la rentabilidad del fondo $i$ en el mes $t$, $r_{ft}$ la rentabilidad de la referencia sin riesgo en el mismo mes, la barra superior denota el promedio temporal y $s(\\cdot)$ la desviación estándar muestral del exceso. La medida no exige suponer un modelo de equilibrio, lo que la vuelve útil para comparar fondos con políticas de inversión heterogéneas.\n\nLos límites de la razón son conocidos y orientan su uso en este trabajo. Lo (2002) demostró, que se trata de un estimador con error muestral, que su anualización mediante la raíz de doce, solo es exacta cuando los retornos mensuales son independientes e idénticamente distribuidos, y que la autocorrelación puede inflarla o reducirla de forma apreciable.\n\nLa comparación entre dos fondos añade otra dificultad, porque la diferencia de sus razones, depende de la correlación entre ambos y de las colas de sus distribuciones. Ledoit y Wolf (2008) propusieron por ello contrastes robustos basados en el remuestreo de bloques circulares, que conservan la dependencia temporal y evitan suponer normalidad; el presente estudio adopta una versión exploratoria de ese principio.\n\nLa elección de la referencia condiciona también el signo de la medida. Cuando la tasa de referencia supera la rentabilidad del fondo, la razón se vuelve negativa y pierde capacidad de ordenamiento, ya que una mayor volatilidad reduce la magnitud del cociente negativo; por ello, este trabajo interpreta los valores negativos como señal de que el fondo no cubrió su costo de oportunidad, sin convertirlos en una clasificación fina.\n\nLa moneda introduce un segundo eje de comparación. Un fondo en dólares mide su rentabilidad en dólares y su referencia natural es una tasa en esa moneda, mientras que el partícipe que consume en soles asume la variación del tipo de cambio como un riesgo adicional; por esta razón, los indicadores se calculan dentro de cada moneda y la variación cambiaria entra al modelo como un regresor común."
+    },
+    {
+      "clave": "persistencia",
+      "titulo": "Habilidad, suerte y persistencia",
+      "origen": "journal",
+      "texto": "La primera línea examina si el desempeño de los fondos refleja habilidad o simple suerte, y su respuesta despunta con claridad: la proporción de fondos con un desempeño superior genuino es pequeña y depende del tipo de activo. Huang et al. (2026) estiman con la tasa de falsos descubrimientos que cerca de un tercio de los fondos estadounidenses de bonos supera a su referencia, frente a menos del 2 % de los fondos de acciones, y Huang et al. (2025) ubican la habilidad de los gestores de bonos sobre todo en la deuda corporativa.\n\nEl estudio de Hsu et al. (2025) refina ese control al incorporar características de los fondos en la prueba de falsos descubrimientos y obtiene carteras de fondos seleccionados que superan a las elegidas sin esa información. La lección metodológica para el caso peruano es directa: cuando se comparan muchas categorías a la vez, la significancia individual sobrestima los hallazgos y exige una corrección por multiplicidad como la de Holm (1979).\n\nLos trabajos del grupo de Malhotra aportan una lectura basada en razones de desempeño que separa la recompensa por riesgo de la habilidad del gestor. En los fondos del sector financiero estadounidense, las razones ajustadas al riesgo superan a las del mercado sin alfas distintas de cero (Malhotra et al., 2023); en la India, los fondos ofrecen menor rentabilidad y volatilidad que sus índices, pero mejor rentabilidad por unidad de riesgo (Malhotra et al., 2024); y en los fondos de energía la sensibilidad al mercado domina el resultado (Malhotra y Nippani, 2024).\n\nLa persistencia del desempeño completa esta línea con evidencia poco alentadora para quien persigue ganadores. Mateus et al. (2025) identifican ganadores persistentes hasta por 36 meses cuando el alfa se ajusta por referencia y por grupo de pares, Otero González et al. (2025) no hallan persistencia general en fondos de mercados emergentes, aunque los mejor calificados, superan al resto a tres años, y Kothapalli et al. (2026) advierten que el fondo más rentable del año anterior tiende a revertir hacia la media.\n\nLa conducta en las crisis matiza la comparación por tipo de fondo. Leite (2024) muestra que los fondos multiactivo internacionales rinden por debajo de su referencia incluso antes de comisiones y alcanzan un desempeño neutral durante las crisis, con mejoras en los más cargados a acciones, un hallazgo que nutre la expectativa de diferencias sistemáticas entre fondos mixtos y fondos de renta fija."
+    },
+    {
+      "clave": "hipotesis",
+      "titulo": "Vacío de investigación e hipótesis",
+      "origen": "journal",
+      "texto": "El balance de la literatura deja un vacío nítido. La evidencia reciente se concentra en mercados profundos con miles de fondos y bases comerciales, mientras que los mercados bimonetarios pequeños carecen de comparaciones por tipo de fondo que informen la incertidumbre de la razón de Sharpe y la influencia del tipo de cambio; el presente estudio atiende ese vacío para el Perú con datos públicos extraídos de forma reproducible.\n\nLas hipótesis derivan de ese marco. La primera (H1) sostiene que los tipos con mayor exposición a la renta variable presentan razones de Sharpe medianas superiores a las de los fondos de deuda; la segunda (H2), que esa diferencia es estadísticamente distinguible del azar; y la tercera (H3), que la variación del tipo de cambio se asocia con la rentabilidad mensual una vez considerados el tipo, la moneda, la volatilidad previa y la inercia de la rentabilidad."
+    }
+  ],
+  "antecedentes": [
+    {
+      "clave": "habilidad",
+      "titulo": "Habilidad, suerte y persistencia del desempeño",
+      "origen": "journal",
+      "texto": "La primera línea examina si el desempeño de los fondos refleja habilidad o simple suerte, y su respuesta despunta con claridad: la proporción de fondos con un desempeño superior genuino es pequeña y depende del tipo de activo. Huang et al. (2026) estiman con la tasa de falsos descubrimientos que cerca de un tercio de los fondos estadounidenses de bonos supera a su referencia, frente a menos del 2 % de los fondos de acciones, y Huang et al. (2025) ubican la habilidad de los gestores de bonos sobre todo en la deuda corporativa.\n\nEl estudio de Hsu et al. (2025) refina ese control al incorporar características de los fondos en la prueba de falsos descubrimientos y obtiene carteras de fondos seleccionados que superan a las elegidas sin esa información. La lección metodológica para el caso peruano es directa: cuando se comparan muchas categorías a la vez, la significancia individual sobrestima los hallazgos y exige una corrección por multiplicidad como la de Holm (1979).\n\nLos trabajos del grupo de Malhotra aportan una lectura basada en razones de desempeño que separa la recompensa por riesgo de la habilidad del gestor. En los fondos del sector financiero estadounidense, las razones ajustadas al riesgo superan a las del mercado sin alfas distintas de cero (Malhotra et al., 2023); en la India, los fondos ofrecen menor rentabilidad y volatilidad que sus índices, pero mejor rentabilidad por unidad de riesgo (Malhotra et al., 2024); y en los fondos de energía la sensibilidad al mercado domina el resultado (Malhotra y Nippani, 2024).\n\nLa persistencia del desempeño completa esta línea con evidencia poco alentadora para quien persigue ganadores. Mateus et al. (2025) identifican ganadores persistentes hasta por 36 meses cuando el alfa se ajusta por referencia y por grupo de pares, Otero González et al. (2025) no hallan persistencia general en fondos de mercados emergentes, aunque los mejor calificados, superan al resto a tres años, y Kothapalli et al. (2026) advierten que el fondo más rentable del año anterior tiende a revertir hacia la media.\n\nLa conducta en las crisis matiza la comparación por tipo de fondo. Leite (2024) muestra que los fondos multiactivo internacionales rinden por debajo de su referencia incluso antes de comisiones y alcanzan un desempeño neutral durante las crisis, con mejoras en los más cargados a acciones, un hallazgo que nutre la expectativa de diferencias sistemáticas entre fondos mixtos y fondos de renta fija."
+    },
+    {
+      "clave": "gestor",
+      "titulo": "Gestor, escala y flujos",
+      "origen": "journal",
+      "texto": "Una segunda línea estudia las características del gestor y de la organización. Durán-Santomil et al. (2023) no encuentran diferencias de desempeño entre equipos y gestores individuales en fondos europeos de bonos, Tolikas y Callonnec (2023) asocian la edad y la certificación profesional del gestor con un mejor desempeño ajustado en la eurozona, y Evans et al. (2024) muestran que los activos que el gestor administra fuera del fondo reducen su rendimiento.\n\nLa escala y los flujos completan el bloque: van Binsbergen et al. (2026) atribuyen a los rendimientos decrecientes a escala buena parte de las diferencias de patrimonio entre fondos, Zhang et al. (2024) observan que los partícipes chinos persiguen a los fondos estrella y aciertan al elegirlos, y Abis y Lines (2024) documentan que los flujos castigan a los fondos que se alejan de la estrategia prometida. La gestión activa, por su parte, disminuye en los periodos volátiles y se asocia con un peor desempeño de corto plazo (Matallín-Sáez y de Mingo-López, 2024), mientras que los fondos activos con propiedad común de empresas competidoras logran mayores retornos netos (Charoenwong et al., 2026)."
+    },
+    {
+      "clave": "sostenibilidad",
+      "titulo": "Sostenibilidad y responsabilidad social",
+      "origen": "journal",
+      "texto": "La sostenibilidad configura una tercera línea, cuya evidencia sobre la rentabilidad es mixta. Li y Li (2025) hallan en fondos chinos una relación en forma de U invertida entre la integración responsable y el desempeño, Gantchev et al. (2024) muestran que los fondos compraron acciones sostenibles para atraer flujos y que esas compras rindieron menos, Artinger y Kreuzer (2026) revelan que los fondos responsables puntúan mejor en criterios ambientales, sociales y de gobierno sin quedar libres de escándalos, y Fang y Luo (2026) encuentran que los fondos de biodiversidad rinden menos que su referencia y cobran comisiones más altas."
+    },
+    {
+      "clave": "entorno",
+      "titulo": "Entorno institucional, riesgos externos y liquidez",
+      "origen": "journal",
+      "texto": "Una cuarta línea vincula el desempeño con el entorno institucional y con los riesgos del exterior. Los trabajos de Fleta-Asín y Muñoz muestran que la distancia institucional y la distancia legal entre países deterioran el desempeño ajustado de los fondos internacionales estadounidenses (Fleta-Asín y Muñoz, 2023, 2025), mientras que Nguyen et al. (2024) encuentran que el riesgo político de las empresas en cartera reduce el desempeño y que el riesgo geopolítico nacional no lo afecta.\n\nLa dimensión temporal del riesgo externo y la liquidez de los mercados cierran esta línea. Liu et al. (2024) estiman que el efecto del riesgo geopolítico sobre la toma de riesgo de los fondos chinos cambia de signo en el tiempo y difiere entre fondos de crecimiento, balanceados y de ingreso, mientras que los fondos más hábiles negocian sus acciones en el mercado más líquido (F. Jiao et al., 2025) y los fondos internacionales que rotan con intensidad entre países, agregan más valor (W. Jiao et al., 2025)."
+    },
+    {
+      "clave": "medicion",
+      "titulo": "Medición del riesgo y de su recompensa",
+      "origen": "journal",
+      "texto": "La quinta línea revisa la propia relación entre riesgo y rentabilidad. Alemany et al. (2025) estiman con regresiones de cresta una relación positiva entre ambas en casi todo el periodo que se vuelve negativa en las recesiones profundas, y Lorimer et al. (2024) muestran que las carteras optimizadas con medidas asimétricas de riesgo, como la semidesviación, superan a las que se basan en la varianza."
+    }
   ],
   "discusion": [
-    {"clave": "interpretacion", "titulo": "Interpretación financiera de los resultados", "origen": "", "texto": ""},
-    {"clave": "contraste", "titulo": "Contraste con los antecedentes internacionales", "origen": "", "texto": ""},
-    {"clave": "coincidencias", "titulo": "Coincidencias y divergencias con otros estudios", "origen": "", "texto": ""},
-    {"clave": "inversionistas", "titulo": "Implicaciones para inversionistas", "origen": "", "texto": ""},
-    {"clave": "administradoras", "titulo": "Implicaciones para administradoras de fondos", "origen": "", "texto": ""},
-    {"clave": "regulatorias", "titulo": "Implicaciones regulatorias (solo si están justificadas)", "origen": "", "texto": ""},
-    {"clave": "limitaciones", "titulo": "Alcances y limitaciones", "origen": "proyecto", "texto": "- Selección de boletines legibles y presencia de faltantes temporales.\n- Ausencia de identificador SMV y de datos homogéneos de patrimonio y partícipes por serie.\n- Posibles cambios de denominación o de clase de los fondos.\n- Sesgo de supervivencia del panel balanceado: ETF y estructurados quedan fuera.\n- Suavizado de retornos por interpolación y winsorización.\n- Comparación separada por moneda; la tasa interbancaria es una referencia aproximada, no un activo libre de riesgo invertible.\n- Pocas unidades temporales para la inferencia: la variación cambiaria es común a todas las series de un mes.\n- Los resultados son asociaciones de un diseño observacional; no se extrapolan al universo de fondos ni aseguran desempeño futuro."}
+    {
+      "clave": "interpretacion",
+      "titulo": "Interpretación financiera de los resultados",
+      "origen": "journal",
+      "texto": "Los resultados responden a la pregunta de investigación con un matiz central: los fondos de acciones ofrecen la mejor relación mediana entre exceso de rentabilidad y volatilidad en ambas monedas, pero esa posición no se distingue estadísticamente de la de los fondos de deuda. La evidencia respalda, por tanto, la primera hipótesis en su versión descriptiva y no permite aceptar la segunda, en línea con la advertencia de Lo (2002) sobre el error muestral de la razón de Sharpe en horizontes de pocos años.\n\nEl hallazgo más firme concierne a los fondos flexibles, que rinden menos que Deuda en ambas monedas tanto en exceso medio como en razón de Sharpe agregada, con una desventaja que se volvió persistente en la racha de meses desfavorables de la Figura 4 del journal, durante la cual la tasa interbancaria promedió 7,11 % en soles y 4,44 % en dólares, frente a 3,05 % y 2,39 % en el resto de la ventana. La libertad de asignación que define a esta categoría no se tradujo en una gestión táctica rentable durante el periodo estudiado, un resultado afín al de Matallín-Sáez y de Mingo-López (2024), quienes asocian la gestión activa en periodos volátiles con un peor desempeño de corto plazo.\n\nLas razones negativas de Deuda no implican pérdidas para el partícipe, ya que estos fondos, obtuvieron una rentabilidad positiva y estable, con un índice de riqueza que creció casi sin retrocesos (Figura 2 del journal). Reflejan, más bien, que la tasa interbancaria, un costo de oportunidad mayorista al que el pequeño ahorrista no accede de forma directa, superó su rendimiento durante el ciclo de alzas que llevó la tasa en soles de 0,24 % en agosto de 2020 a 7,76 % en febrero de 2023, de acuerdo con las series de BCRPData del propio panel.\n\nLa asociación negativa entre la depreciación del sol y la rentabilidad mensual confirma la tercera hipótesis y admite una lectura financiera coherente: los episodios de depreciación, coinciden con tensiones en los mercados de riesgo que reducen el valor de las carteras, en sintonía con la sensibilidad de los fondos a los riesgos externos que documentan Nguyen et al. (2024) y Liu et al. (2024). El tipo de cambio actuaría así como termómetro de la aversión al riesgo más que como un simple efecto de conversión contable, una interpretación que el diseño observacional no permite convertir en causalidad.\n\nLa cronología de 2022 ilustra ese canal y también su límite. Las tres depreciaciones superiores a 3 % de ese año, en abril, junio y septiembre, enmarcan el tramo en que la mayoría de los grupos registró su caída máxima (Figura 2 del journal), pero la pendiente de la Figura 5 del journal se atenúa sin esos meses y julio de 2021, con una depreciación mayor, no trajo pérdidas comparables, de modo que el tipo de cambio no resume por sí solo el riesgo del periodo.\n\nLa estimación asume, sin embargo, una pendiente cambiaria común para las series en soles y en dólares. Esa restricción impide distinguir el canal de valoración de los activos externos, que favorecería a los fondos en soles con cartera en dólares, del canal de riesgo que afecta a todas las series, y una interacción entre la moneda y la variación cambiaria permitiría separarlos en estudios posteriores.\n\nLa ausencia de una relación significativa entre la volatilidad previa y la rentabilidad, tampoco contradice la teoría. El modelo de Sharpe (1964) solo promete una prima por el riesgo sistemático, y la evidencia de Alemany et al. (2025) muestra que la relación entre riesgo y rentabilidad varía en el tiempo e incluso se invierte en las recesiones, de modo que una ventana que reúne la salida de la pandemia, el ciclo de alzas de tasas y la recuperación posterior difícilmente revela una pendiente estable."
+    },
+    {
+      "clave": "contraste",
+      "titulo": "Contraste con la literatura e inferencia",
+      "origen": "journal",
+      "texto": "La coincidencia con la literatura internacional es notable. Como en los trabajos de Huang et al. (2026) y de Hsu et al. (2025), la proporción de diferencias que sobrevive a un control por multiplicidad es pequeña, y como en los fondos indios que analizan Malhotra et al. (2024), una mejor rentabilidad por unidad de riesgo puede coexistir con diferencias absolutas que no resultan significativas.\n\nLa comparación entre esquemas de inferencia deja una lección para los estudios locales con datos de panel. Los errores clásicos habrían convertido tres asociaciones en hallazgos sólidos, mientras que la agrupación por serie y por mes, como recomiendan Petersen (2009) y Cameron et al. (2011), reduce el mensaje a la única relación que resiste, la cambiaria.\n\nLa sensibilidad del coeficiente de Mixtos ilustra el mismo principio desde otro ángulo. Su significancia aparece en dos submuestras y desaparece en el modelo principal, un comportamiento que, a la luz de Wasserstein y Lazar (2016), aconseja informar la magnitud y su incertidumbre en lugar de sumar o restar un hallazgo según el lado del umbral en que cae el valor $p$."
+    },
+    {
+      "clave": "implicaciones",
+      "titulo": "Implicaciones para partícipes, regulador y administradoras",
+      "origen": "journal",
+      "texto": "El partícipe peruano encuentra en estos resultados una pauta práctica: evaluar los fondos dentro de su moneda y frente a su costo de oportunidad, no por la rentabilidad del último año, una recomendación que coincide con la reversión hacia la media que advierten Kothapalli et al. (2026). Para el regulador y las administradoras, la falta de una base pública consolidada de rentabilidades por serie frena la evaluación independiente del desempeño, y su publicación en formato abierto despertaría comparaciones más precisas y menos costosas."
+    },
+    {
+      "clave": "limitaciones",
+      "titulo": "Alcances y limitaciones",
+      "origen": "journal",
+      "texto": "Las limitaciones del estudio delimitan el alcance de sus conclusiones. El panel balanceado, excluye las series de vida corta y categorías como ETF y Estructurados, lo que introduce un posible sesgo de supervivencia, y los grupos de dos o tres series no permiten estimar con precisión la dispersión de su categoría.\n\nLa medición impone restricciones adicionales. La tasa interbancaria es solo una aproximación al activo sin riesgo, la anualización por la raíz de doce supone independencia temporal, las filas interpoladas y acotadas alteran una parte de la información publicada aunque las pruebas de robustez delimitan su influencia, y el modelo describe asociaciones condicionales sin identificar efectos causales.\n\nLa rentabilidad publicada mide la variación del valor cuota y no descuenta las comisiones de suscripción o de rescate que pudiera pagar cada partícipe, ni los impuestos. El estudio carece también de las carteras de cada fondo, de modo que no puede separar la habilidad del gestor de la exposición a factores de riesgo como lo hacen los modelos multifactoriales de la literatura reciente (Malhotra et al., 2023; Mateus et al., 2025)."
+    }
   ],
   "conclusiones": [
-    {"clave": "general", "titulo": "Conclusión del objetivo general", "origen": "", "texto": ""},
-    {"clave": "especificas", "titulo": "Conclusiones por objetivo específico", "origen": "", "texto": ""},
-    {"clave": "limitaciones", "titulo": "Limitaciones", "origen": "", "texto": ""},
-    {"clave": "futuras", "titulo": "Líneas futuras de investigación (si el journal las sustenta)", "origen": "", "texto": ""}
+    {
+      "clave": "general",
+      "titulo": "Conclusión del objetivo general",
+      "origen": "journal",
+      "texto": "El estudio comparó el desempeño ajustado al riesgo de cinco tipos de fondos mutuos peruanos, con un panel mensual construido desde fuentes públicas mediante dos vías de extracción reproducibles. Los fondos de acciones alcanzan la razón de Sharpe mediana más alta en soles y en dólares, pero ningún contraste permite afirmar que superen estadísticamente a los fondos de deuda, de modo que su liderazgo es descriptivo y no inferencial.\n\nLa trayectoria acumulada añade una advertencia práctica a ese liderazgo. Los fondos de acciones hicieron crecer la inversión más que cualquier otro tipo, pero a costa de caídas cercanas a la cuarta parte de su valor que tardaron más de un año en recuperarse, mientras que la estabilidad de Deuda se tradujo en un crecimiento casi sin retrocesos."
+    },
+    {
+      "clave": "especificas",
+      "titulo": "Conclusiones sobre los contrastes y el modelo",
+      "origen": "journal",
+      "texto": "Los fondos flexibles constituyen la única categoría que se separa con significancia de Deuda, y lo hacen por debajo, en ambas monedas. La variación del tipo de cambio es el único factor asociado de manera robusta con la rentabilidad mensual, con signo negativo, mientras que la volatilidad previa y la inercia de la rentabilidad no muestran una relación distinguible del azar.\n\nEl trabajo valida la necesidad de medir la incertidumbre antes de ordenar productos financieros: los errores agrupados por serie y por mes y la corrección por multiplicidad transforman un ordenamiento aparentemente nítido en un conjunto de diferencias que, en su mayoría, no se distinguen del azar. La trazabilidad del proyecto, desde cada documento descargado hasta cada tabla, permite que cualquier lector repita y cuestione esa conclusión."
+    },
+    {
+      "clave": "limitaciones",
+      "titulo": "Limitaciones del estudio",
+      "origen": "journal",
+      "texto": "Las limitaciones del estudio delimitan el alcance de sus conclusiones. El panel balanceado, excluye las series de vida corta y categorías como ETF y Estructurados, lo que introduce un posible sesgo de supervivencia, y los grupos de dos o tres series no permiten estimar con precisión la dispersión de su categoría.\n\nLa medición impone restricciones adicionales. La tasa interbancaria es solo una aproximación al activo sin riesgo, la anualización por la raíz de doce supone independencia temporal, las filas interpoladas y acotadas alteran una parte de la información publicada aunque las pruebas de robustez delimitan su influencia, y el modelo describe asociaciones condicionales sin identificar efectos causales.\n\nLa rentabilidad publicada mide la variación del valor cuota y no descuenta las comisiones de suscripción o de rescate que pudiera pagar cada partícipe, ni los impuestos. El estudio carece también de las carteras de cada fondo, de modo que no puede separar la habilidad del gestor de la exposición a factores de riesgo como lo hacen los modelos multifactoriales de la literatura reciente (Malhotra et al., 2023; Mateus et al., 2025)."
+    },
+    {
+      "clave": "futuras",
+      "titulo": "Líneas futuras de investigación",
+      "origen": "journal",
+      "texto": "Las investigaciones futuras pueden ampliar la cobertura a las series de vida corta, incorporar comisiones y carteras para estimar alfas multifactoriales y modelar la interacción entre la moneda del fondo y el tipo de cambio. Con esa información, la comparación podría pasar del desempeño de los tipos de fondo a la habilidad de sus gestores."
+    }
+  ],
+  "metodos": [
+    {
+      "clave": "criterio",
+      "titulo": "Diseño y selección de la ventana",
+      "origen": "journal",
+      "texto": "Diseño cuantitativo, observacional, retrospectivo y longitudinal. Unidad de análisis: serie definida por administradora, denominación y moneda. Criterios previos a la estimación: al menos 60 meses comunes, cuatro tipos de fondo y 4 000 filas completas. Ventana final: agosto de 2020 a agosto de 2025, 66 series y 4 026 observaciones. No se seleccionó por valores p, signos de coeficientes ni Sharpe."
+    },
+    {
+      "clave": "extraccion",
+      "titulo": "Cobertura y trazabilidad",
+      "origen": "journal",
+      "texto": "Se descargaron 77 boletines AAF: 75 aceptados, dos excluidos (junio de 2024 y diciembre de 2025), 15 546 filas leídas. BCRPData: 3 781 registros diarios y mensuales consultados el 20 de noviembre de 2026, diciembre de 2018 a diciembre de 2025. El journal informa que el docente aceptó la fuente alternativa y la frecuencia mensual; no se presenta aquí una autorización escrita independiente. La unión por mes es de muchos a uno."
+    },
+    {
+      "clave": "tratamiento",
+      "titulo": "Tratamiento de faltantes y extremos",
+      "origen": "journal",
+      "texto": "El procedimiento completó 175 filas (4,35 % del panel), marcadas con `imputado`. Solo se interpolaron huecos interiores de uno a tres meses; máximo 15 % de historial imputado por serie. Se rechazan factores no positivos o retornos implícitos de 50 % o más en valor absoluto. Se aplicaron límites de Tukey de tres rangos intercuartílicos por tipo y moneda."
+    },
+    {
+      "clave": "inferencia",
+      "titulo": "Contrastes y robustez",
+      "origen": "journal",
+      "texto": "Se comparó la mediana mensual del exceso frente a Deuda dentro de la moneda, con al menos tres series por tipo y mes. Errores HAC de tres rezagos y ajuste de Holm para seis contrastes. Remuestreo pareado de bloques circulares de tres meses: 1 999 repeticiones, semilla 501, intervalos exploratorios sin ajuste por multiplicidad. En el MCO principal se agrupa por serie y mes, con 60 grados de libertad; no se incluyen efectos fijos de mes porque absorberían la variación cambiaria. Se consideran especificaciones sin acotar, sin imputaciones, sin alertas de auditoría, agrupación unidimensional y efectos fijos de serie."
+    }
+  ],
+  "resultados": [
+    {
+      "clave": "rentabilidad",
+      "titulo": "Rentabilidad y riesgo",
+      "origen": "journal",
+      "texto": "Acciones obtiene rentabilidad anualizada mediana de 10,44 % en soles y 8,89 % en dólares, con volatilidades de 16,75 % y 15,21 %. Deuda obtiene 4,04 % y 2,91 %, con volatilidades inferiores a 1 %. Flexibles registra rentabilidad casi nula en soles y 0,71 % en dólares. Los grupos de tamaño desigual limitan la comparación."
+    },
+    {
+      "clave": "riqueza",
+      "titulo": "Trayectoria acumulada",
+      "origen": "journal",
+      "texto": "Acciones cierra con índices de riqueza de 165,8 en soles y 159,4 en dólares, y caídas máximas de 24,8 % y 23,6 % en 2022. Deuda nunca cedió más de 0,8 % desde su máximo. Flexibles cierra con índices de 104,3 y 106,0. La trayectoria usa carteras de igual peso dentro de cada tipo y moneda."
+    },
+    {
+      "clave": "sharpe",
+      "titulo": "Desempeño ajustado al riesgo",
+      "origen": "journal",
+      "texto": "Acciones encabeza la mediana de Sharpe en soles (0,42) y dólares (0,44), seguida de Mixtos (0,18 y 0,35). Deuda y Flexibles presentan valores negativos. El ordenamiento de medianas no demuestra superioridad estadística."
+    },
+    {
+      "clave": "contrastes",
+      "titulo": "Contrastes frente a Deuda",
+      "origen": "journal",
+      "texto": "Flexibles es el único tipo con diferencias significativas del exceso mensual frente a Deuda después del ajuste de Holm, en ambas monedas: −0,33 puntos porcentuales en soles (p ajustado = 0,029) y −0,12 en dólares (p ajustado = 0,047). Acciones en dólares no presenta diferencia significativa (p ajustado = 1). Los contrastes de Sharpe mediante remuestreo son exploratorios."
+    },
+    {
+      "clave": "modelo",
+      "titulo": "Modelo econométrico",
+      "origen": "journal",
+      "texto": "El modelo principal tiene R² = 0,069. La depreciación mensual del sol se asocia con una menor rentabilidad: β = −0,343, p = 0,009, IC 95 % de −0,594 a −0,091. La volatilidad previa y la rentabilidad rezagada no alcanzan significancia con errores agrupados en dos dimensiones. No se interpreta como efecto causal."
+    },
+    {
+      "clave": "robustez",
+      "titulo": "Robustez",
+      "origen": "journal",
+      "texto": "El coeficiente cambiario oscila entre −0,343 y −0,384 en las especificaciones de robustez, con p inferior a 0,013. La exclusión de ventanas con saltos de 50 % o más no cambia la muestra. Mixtos se vuelve significativo en la muestra sin imputaciones y en la que excluye alertas de auditoría; no es un resultado robusto. El liderazgo mediano de Acciones en Sharpe se conserva al recalcular sin acotar."
+    }
   ]
 }

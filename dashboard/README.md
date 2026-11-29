@@ -26,3 +26,12 @@ Cada descarga ofrece XLSX nativo (columnas separadas, fechas y números reales, 
 
 ## Cuidados metodológicos
 Diseño observacional con datos de la AAF y BCRPData; no hay extracción directa desde la SMV y la documentación no contiene una autorización docente escrita de sustitución de fuente. Las estimaciones dinámicas con filtros son exploratorias y se distinguen de los resultados oficiales de la investigación.
+
+### Revisión integral de contenidos (29/11/2026)
+- Las siete secciones presentan contenido procedente del journal o de la documentación del proyecto. Los resúmenes de métodos y resultados son adaptaciones para el portal, no una transcripción integral.
+- Cinco líneas del estado del arte con accesos individuales, títulos en español (traducción descriptiva), metadatos de la matriz, 30 fichas y cuatro documentos por ficha. Cuartiles y SJR reportados, no verificados independientemente.
+- Descarga local con nombre personalizado: journal sin sufijo de páginas; traducciones sin `only-translated`. Si se usa el enlace externo de respaldo, GitHub conserva el nombre original.
+- Enlace Colab derivado de la ruta real del cuaderno publicado. No requiere modificar la Carpeta 3.
+- El ZIP general de los 34 proyectos no existe como archivo publicado; la colección y las descargas individuales sí están disponibles.
+- Pruebas en entorno reproducible: `python -m pip install -r dashboard/requirements-dev.txt`; ejecutar desde la raíz `(cd dashboard && python -m pytest tests/ -q)`. Recomendado Python 3.13.
+- Pendientes de control externo: visualización en Streamlit Cloud, funcionamiento de enlaces en vivo, autorización escrita de sustitución de fuente, licencias de redistribución y verificación individual de cuartiles.

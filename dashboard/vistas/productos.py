@@ -6,6 +6,7 @@ import html
 import streamlit as st
 
 import portal_config as pc
+import nav
 from vistas import comunes as cm
 
 
@@ -41,8 +42,8 @@ def _tarjeta(clave: str, d: dict, icono: str, ancha: bool = False, extra_repo: s
     st.caption(d["descripcion"])
     vis = d.get("visualizacion_url", "")
     _visor(vis, d["titulo"], clave)
-    cm.descarga_repositorio("Descargar PDF", d.get("descarga_pdf_url", ""), d.get("ruta_pdf", ""), f"pdf_{clave}")
-    cm.descarga_repositorio("Proyecto fuente editable (ZIP)", d.get("proyecto_zip_url", ""), d.get("ruta_zip", ""), f"zip_{clave}")
+    cm.descarga_repositorio("Descargar PDF", d.get("descarga_pdf_url", ""), d.get("ruta_pdf", ""), f"pdf_{clave}", d.get("nombre_descarga_pdf", ""))
+    cm.descarga_repositorio("Proyecto fuente editable (ZIP)", d.get("proyecto_zip_url", ""), d.get("ruta_zip", ""), f"zip_{clave}", d.get("nombre_descarga_zip", ""))
     if extra_repo:
         st.link_button("Repositorio GitHub", extra_repo, icon=":material/code:", width="stretch")
 
@@ -52,6 +53,7 @@ def render() -> None:
     pr = pc.documentos()["productos"]
     st.markdown("<h2 style='margin-top:2rem'>Productos académicos principales</h2>", unsafe_allow_html=True)
     st.caption("Documentos publicados en GitHub; enlaces fijados a la versión comprobada del repositorio.")
+    st.button("Consultar las cinco líneas temáticas y los 30 antecedentes", key="productos_antecedentes", on_click=nav.ir, args=("s1", "antecedentes"), width="stretch")
     c = st.columns(2, gap="medium")
     with c[0]:
         _tarjeta("journal", pr["journal"], "article", extra_repo=p["repositorio_url"])
@@ -62,7 +64,7 @@ def render() -> None:
     with c[1]:
         _tarjeta("matriz", pr["matriz"], "article")
     g = pr["paquete_general"]
-    st.markdown("<div class='fm-bloque' style='margin-top:14px'><h4>Paquete general de plantillas y proyectos académicos "
+    st.markdown("<div class='fm-bloque' style='margin-top:14px'><h4>Colección de 34 proyectos editables "
                 f"{cm.chip_estado(g.get('estado', 'pendiente'))}</h4><p class='vacio'>{html.escape(g['descripcion'])} "
                 "Los proyectos se desarrollan en Typst, sin perjuicio de los requisitos de LaTeX de la consigna docente.</p></div>", unsafe_allow_html=True)
     if pc.es_url(g.get("carpeta_url")):

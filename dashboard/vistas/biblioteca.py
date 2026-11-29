@@ -44,6 +44,11 @@ def _restablecer() -> None:
         st.session_state.pop(k, None)
 
 
+def _elegir_linea(titulo: str) -> None:
+    _restablecer()
+    st.session_state["b_eje"] = [titulo]
+
+
 def _poster_html(a: dict) -> str:
     """HTML para el área de póster (imagen si existe, placeholder suave si no)."""
     m = a.get("miniatura", "") or a.get("poster_pdf", "")
@@ -71,7 +76,7 @@ def _badges_html(a: dict) -> str:
 
 
 def _tarjeta(a: dict, i: int) -> None:
-    """Una tarjeta de artículo. El botón «Abrir ficha» cubre toda la tarjeta (CSS)."""
+    """Una tarjeta de artículo con acceso visible a su ficha."""
     titulo = a.get("titulo_es") or a.get("titulo_original") or f"Póster {a['numero']:02d}"
     autores = ", ".join(a.get("autores", [])[:2]) or "Autores pendientes"
     anio = a.get("anio") or ""
@@ -84,12 +89,31 @@ def _tarjeta(a: dict, i: int) -> None:
             f'{_badges_html(a)}',
             unsafe_allow_html=True,
         )
-        st.button(f"Abrir ficha del póster {a['numero']:02d}", key=f"a_{a['id']}", on_click=nav.ir,
+        st.button(f"Ver antecedente {a['numero']:02d}", width="stretch", key=f"a_{a['id']}", on_click=nav.ir,
                   args=("s1", "antecedentes", a["id"]))
 
 
 def biblioteca() -> None:
     arts = pc.articulos()
+    st.markdown("### Estado del arte y antecedentes individuales")
+    st.write("Selecciona una ficha para consultar el objetivo, muestra, metodología, resultados, aporte y referencia del estudio, junto con el artículo original, la traducción, el póster y el proyecto Typst.")
+    if arts:
+        opciones = {a["id"]: f'{a["numero"]:02d} · {a.get("titulo_es") or a["titulo_original"]}' for a in arts}
+        col_sel, col_ir = st.columns([4, 1], vertical_alignment="bottom")
+        elegido = col_sel.selectbox("Ir directamente a un antecedente", list(opciones), format_func=opciones.get, key="b_directo")
+        col_ir.button("Abrir ficha", key="b_abrir_directo", on_click=nav.ir, args=("s1", "antecedentes", elegido), width="stretch")
+    st.markdown("### Cinco líneas temáticas del estado del arte")
+    st.caption("Consulta la síntesis del journal y abre los antecedentes correspondientes a cada línea.")
+    for i, b in enumerate(pc.contenido().get("antecedentes", []), 1):
+        miembros = [a for a in arts if a.get("eje_tematico") == b["titulo"]]
+        with st.expander(f"{i:02d} · {b['titulo']} ({len(miembros)} artículos)", expanded=True):
+            cm.bloque(b["titulo"], b["texto"], b["origen"])
+            st.button(f"Ver antecedentes de esta línea ({len(miembros)})", key=f"linea_{i}",
+                      on_click=_elegir_linea, args=(b["titulo"],), width="stretch")
+            for a in miembros:
+                st.button(f"{a['numero']:02d} · {a['titulo_es']}", key=f"linea_ficha_{a['id']}",
+                          on_click=nav.ir, args=("s1", "antecedentes", a["id"]), width="stretch")
+    st.markdown("### Galería y buscador de los 30 antecedentes")
     total = len(arts)
     con_meta = sum(pc.tiene_metadatos(a) for a in arts)
     con_poster = sum(pc.enlace_doc(a, "poster_pdf")[1] != "" for a in arts)
@@ -106,8 +130,8 @@ def biblioteca() -> None:
         f2.button("Limpiar filtros", on_click=_restablecer, icon=":material/restart_alt:", width="stretch")
         g = st.columns(4)
         g[0].multiselect("Año", _opciones(arts, "anio"), key="b_anio", placeholder="Todos", disabled=not _opciones(arts, "anio"))
-        g[1].multiselect("Cuartil", ["Q1", "Q2"], key="b_cuartil", placeholder="Q1 y Q2",
-                         help="Solo se marca un cuartil cuando está verificado en Scimago.")
+        g[1].multiselect("Cuartil reportado (sin verificación)", ["Q1", "Q2"], key="b_cuartil", placeholder="Q1 y Q2",
+                         help="El filtro usa el cuartil consignado en la matriz; no certifica indexación ni cuartil.")
         g[2].multiselect("Revista", _opciones(arts, "revista"), key="b_revista", placeholder="Todas", disabled=not _opciones(arts, "revista"))
         g[3].multiselect("Eje temático", _opciones(arts, "eje_tematico"), key="b_eje", placeholder="Todos", disabled=not _opciones(arts, "eje_tematico"))
     lista = _filtrar(arts)
@@ -115,7 +139,7 @@ def biblioteca() -> None:
     if not lista:
         st.warning("Ninguna ficha cumple los filtros elegidos.", icon=":material/search_off:")
         return
-    por_fila = 5
+    por_fila = 3
     for i in range(0, len(lista), por_fila):
         cols = st.columns(por_fila, gap="small")
         for j, (col, a) in enumerate(zip(cols, lista[i:i + por_fila])):
@@ -138,29 +162,38 @@ def ficha(id_: str) -> None:
     idx = arts.index(a)
     ant, sig = (arts[idx - 1] if idx > 0 else None), (arts[idx + 1] if idx < len(arts) - 1 else None)
     with st.container(key=f"ficha_{a['id']}"):
-        st.markdown(f"<div class='fm-ficha'><h2>Póster {a['numero']:02d} {cm.chip_estado(a['estado'])}</h2></div>", unsafe_allow_html=True)
+        st.markdown(f"<div class='fm-ficha'><h2>Antecedente {a['numero']:02d} {cm.chip_estado(a['estado'])}</h2></div>", unsafe_allow_html=True)
         titulo = a.get("titulo_es") or a.get("titulo_original") or "Ficha pendiente de metadatos"
         autores = ", ".join(a.get("autores", [])) or "Autores pendientes"
         rev = " · ".join(x for x in [a.get("revista", ""), str(a.get("anio", "")), a.get("cuartil", "") if a.get("cuartil_verificado") else ""] if x)
         st.markdown(f"<div class='fm-ficha'><div class='fm-meta-ficha'><div><b>{html.escape(titulo)}</b></div></div>"
                     f"<div class='fm-meta-ficha'><span>{html.escape(autores)}</span><span>{html.escape(rev)}</span></div></div>",
                     unsafe_allow_html=True)
+        st.button("Volver a los 30 antecedentes", key="f_volver_arriba", on_click=nav.ir, args=("s1", "antecedentes", None))
+        st.caption("Línea de investigación: " + a.get("eje_tematico", ""))
+        st.caption(f"Editorial: {a.get('editorial', '')} · SJR 2025 consignado en matriz: {a.get('sjr_2025_reportado', '')} (sin verificación independiente)")
+        st.caption("Título original: " + a["titulo_original"])
+        st.caption("Título en español: traducción descriptiva del título original. Cuartil consignado en matriz: " + a.get("cuartil", "No informado") + " (sin verificación independiente).")
         c = st.columns([3, 2])
         with c[0]:
-            pares = "".join(_par(k, v) for k, v in [
-                ("Objetivo", a.get("objetivo")), ("Método", a.get("datos_metodologia")),
-                ("Resultados", a.get("resultados")), ("Contribución", a.get("aporte")),
-                ("Referencia APA", a.get("referencia_apa"))])
+            st.markdown("### Ficha académica")
+            for k, v in [("Objetivo", a.get("objetivo")), ("Datos, muestra y metodología", a.get("datos_metodologia")),
+                         ("Principales resultados", a.get("resultados")), ("Aporte a la investigación", a.get("aporte")),
+                         ("Referencia APA 7", a.get("referencia_apa"))]:
+                if v:
+                    st.markdown(f"**{k}**")
+                    st.write(v)
+            st.caption("Fuente: matriz bibliográfica de la investigación.")
             miniatura = pc.ruta_asset(a.get("miniatura", ""))
             if miniatura:
                 st.image(str(miniatura), caption="Póster bibliográfico · página completa", width="stretch")
-            st.markdown(f"<div class='fm-bloque'>{pares}</div>", unsafe_allow_html=True)
+
         with c[1]:
             st.markdown(f"<div class='fm-bloque'>{_par('DOI', a.get('doi', ''))}</div>", unsafe_allow_html=True)
             doi_url = pc.url_doi(a.get("doi", ""))
             if doi_url:
                 st.link_button(f"Abrir DOI · {a['doi']}", doi_url, width="stretch")
-            st.markdown("<small style='color:#6a7284'>Documentos disponibles para esta ficha:</small>", unsafe_allow_html=True)
+            st.markdown("### Original, traducción, póster y ZIP")
             st.caption("Los originales y las traducciones están en el repositorio; sus licencias de distribución requieren revisión individual.")
             for clave, nombre, formato in pc.DOCUMENTOS:
                 estado, descarga = pc.enlace_doc(a, clave)
@@ -179,7 +212,8 @@ def ficha(id_: str) -> None:
                     st.link_button(f"Abrir {nombre.lower()}", vis, width="stretch")
                 if descarga:
                     cm.descarga_repositorio(f"Descargar {formato} · {nombre}", descarga,
-                                            registro.get("ruta_repositorio", ""), f"dl_{a['id']}_{clave}")
+                                            registro.get("ruta_repositorio", ""), f"dl_{a['id']}_{clave}",
+                                            registro.get("nombre_descarga", ""))
             st.markdown("</div>", unsafe_allow_html=True)
         st.divider()
         b = st.columns([1, 1, 1])

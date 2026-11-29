@@ -69,3 +69,9 @@
   [class*="st-key-art_"]{min-height:210px}
   [class*="st-key-art_"] .stMarkdown h4{font-size:.95rem}
 }
+
+/* Acceso visible: sustituye la capa de botón invisible de la galería. */
+[class*="st-key-art_"] [data-testid="stElementContainer"]:has(.stButton){position:relative;inset:auto;z-index:4;padding:0 12px 12px}
+[class*="st-key-art_"] [data-testid="stElementContainer"]:has(.stButton) button{width:100%;height:auto;min-height:40px;padding:6px 12px;margin:0;background:var(--superficie);border:1px solid var(--linea);color:var(--tinta)!important;opacity:1;cursor:pointer;border-radius:10px}
+[class*="st-key-art_"] .fm-tags{position:static;margin-top:8px}
+[class*="st-key-art_"] .fm-poster{height:180px}
