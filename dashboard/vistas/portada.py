@@ -21,13 +21,6 @@ def _escudo(p: dict) -> str:
     return "<div class='fm-escudo'>Escudo oficial<br>(pendiente de entrega)</div>"
 
 
-def _foto(p: dict) -> str:
-    ruta = pc.ruta_asset(p.get("foto_autora", ""))
-    if ruta:
-        return f"<div class='fm-foto'><img alt='Fotografía de la autora' src='{cm.imagen_data_uri(ruta)}'></div>"
-    return "<div class='fm-foto'>Fotografía de la autora<br>(se incorporará después)</div>"
-
-
 def _tipos(panel) -> str:
     """Categorías reales del panel con su número de fondos-series (mismos colores que los gráficos)."""
     cuentas = panel.groupby("tipo").id_fondo_serie.nunique().to_dict()
@@ -69,7 +62,7 @@ def render() -> None:
         {journal_html}
       </div>
     </div>
-    <div class="fm-foto-col">{_foto(p)}</div>
+
   </div>
 </div>
 """,

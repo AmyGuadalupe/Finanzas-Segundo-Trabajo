@@ -9,7 +9,7 @@
 .fm-portada::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;z-index:-1;
   border:1px solid rgba(29,42,68,.10);box-shadow:0 0 0 38px rgba(29,42,68,.035),0 0 0 76px rgba(29,42,68,.025);
   translate:calc(var(--px)*-16px) calc(var(--py)*-16px);animation:fmRespira 14s ease-in-out infinite}
-.fm-portada-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(16px,3vw,40px);align-items:start;position:relative;z-index:1}
+.fm-portada-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:start;position:relative;z-index:1}
 .fm-portada-grid>*{min-width:0}
 @media (max-width:760px){.fm-portada-grid{grid-template-columns:1fr}.fm-foto-col{order:-1;justify-self:start}}
 
