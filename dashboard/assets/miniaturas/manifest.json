@@ -1,13 +1,13 @@
 [
   {
     "miniatura": "assets/miniaturas/journal.jpg",
-    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Journal Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - JOURNAL UNIDAD II DEFINITIVO 30 PAGINAS.pdf",
+    "ruta_pdf": "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/Journal Amy Pamela Guadalupe Cordova/Amy Pamela Guadalupe Cordova - JOURNAL UNIDAD II.pdf",
     "pagina": 1,
     "paginas_pdf": 30,
     "ancho": 920,
     "alto": 1300,
-    "sha256_pdf": "2193fecc2687372fda6bbd33414115b32cd88c18b2a439767f75560b77279b05",
-    "sha256_imagen": "47f797880c8f3aec318eaad786034d05e6aae20d1509918a4072e741a2552cb6"
+    "sha256_pdf": "0cd5e84c95f98e253605b434b735d17ede4f2842a4841cef5058481e5fe6b369",
+    "sha256_imagen": "2804be3d60c25e3c1ae973f979295796b00de72fb1bb4004cc85a17a7912ad40"
   },
   {
     "miniatura": "assets/miniaturas/poster_principal.jpg",
@@ -16,8 +16,8 @@
     "paginas_pdf": 1,
     "ancho": 1203,
     "alto": 1700,
-    "sha256_pdf": "5cbf2ffd1acd62d4898694e958ff882b2e4cf451ff96e88ed49129bd869018fd",
-    "sha256_imagen": "c3cf256065064c1383e5736278673b90962a3f4a19ad3c5c37f654dc931545ce"
+    "sha256_pdf": "bd21fa1933f199bbdda5d236398fcb21ed56fa51a65b961cbffb0fac13aa9619",
+    "sha256_imagen": "ef1452d4c5002f737c5d65fa6735ae0a80ab7798dd6543778a121a4868253162"
   },
   {
     "miniatura": "assets/miniaturas/presentacion.jpg",
