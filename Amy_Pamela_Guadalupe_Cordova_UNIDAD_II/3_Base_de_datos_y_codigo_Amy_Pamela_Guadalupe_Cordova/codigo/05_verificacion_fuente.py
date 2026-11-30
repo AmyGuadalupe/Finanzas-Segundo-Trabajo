@@ -154,7 +154,7 @@ def informe_local(rutas):
         df.to_csv(SALIDAS/'verificacion_equivalencia.csv',index=False,float_format='%.12g')
         if df.empty or not df.columnas_tipos.all() or not df.claves.all() or (df.equivalencia<UMBRAL).any():
             raise RuntimeError('Reproducción no conforme; revisar verificacion_equivalencia.csv')
-        originales={p.name for p in SALIDAS.glob('figura*.png')}
+        originales={Path(rel).name for rel in rutas if Path(rel).parent==Path('salidas') and Path(rel).match('figura*.png')}
         nuevos={p.name for p in (t/'salidas').glob('figura*.png')}
         if not originales or originales!=nuevos or any((t/'salidas'/n).stat().st_size==0 for n in nuevos):
             raise RuntimeError('No se regeneraron todas las figuras.')
