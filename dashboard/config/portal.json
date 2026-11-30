@@ -11,7 +11,7 @@
   "repositorio_url": "https://github.com/AmyGuadalupe/Finanzas-Segundo-Trabajo",
   "dashboard_url": "https://amy-guadalupe-fondos-mutuos-peru-u2.streamlit.app/",
   "escudo_institucional": "assets/escudo_uncp.png",
-  "colab_url": "https://colab.research.google.com/github/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/8c1c6ec20f7afba75234006cb4cff9ddeac7e727/Guadalupe_Cordova_Amy_Pamela_UNIDAD-II/3_Base_de_datos_y_codigo_Amy_Pamela_Guadalupe_Cordova/codigo/00_pipeline_colab.ipynb",
+  "colab_url": "https://colab.research.google.com/github/AmyGuadalupe/Finanzas-Segundo-Trabajo/blob/d76c9e63ff46e42b59e1f515876a2e7e86a569b5/Guadalupe_Cordova_Amy_Pamela_UNIDAD-II/3_Base_de_datos_y_codigo_Amy_Pamela_Guadalupe_Cordova/codigo/00_pipeline_colab.ipynb",
   "numero_posters": 30,
   "nota_fuentes": "Fuentes efectivamente utilizadas: boletines mensuales de la Asociación de Administradoras de Fondos del Perú (descarga programática de PDF) y BCRPData (API). Los datos no se extrajeron directamente de la SMV."
 }

@@ -65,24 +65,34 @@ def _es_raiz(p: Path) -> bool:
 
 
 def localizar_proyecto() -> Path:
-    """Devuelve la carpeta que contiene datos_procesados/ y salidas/.
+    """Localiza la base sin depender del directorio de ejecución de Streamlit.
 
-    Orden: variable FM_PROYECTO_RAIZ (opcional, para pruebas), carpeta padre de
-    dashboard/ (estructura anterior), carpeta N.º 3 junto a dashboard/,
-    carpeta general con nombre completo / carpeta N.º 3 (rúbrica actual),
-    y el directorio de trabajo.
+    Prioriza la ruta explícita y la estructura oficial respecto a dashboard/.
+    Si cambia el nombre exterior, busca la carpeta 3 solamente entre los hijos
+    inmediatos de las raíces del repositorio. No elige entre copias ambiguas.
     """
-    candidatos = []
-    if os.environ.get("FM_PROYECTO_RAIZ"):
-        candidatos.append(Path(os.environ["FM_PROYECTO_RAIZ"]))
+    explicita = os.environ.get("FM_PROYECTO_RAIZ")
+    if explicita and _es_raiz(Path(explicita)):
+        return Path(explicita).resolve()
+
     padre = DIR_DASHBOARD.parent
-    candidatos += [padre, padre / NOMBRE_CARPETA_3, padre / NOMBRE_GENERAL / NOMBRE_CARPETA_3, Path.cwd(), Path.cwd() / NOMBRE_CARPETA_3]
-    for c in candidatos:
-        if _es_raiz(c):
-            return c.resolve()
+    bases = list(dict.fromkeys(p.resolve() for p in (padre, Path.cwd(), *Path.cwd().parents)))
+    for base in bases:
+        for c in (base / NOMBRE_GENERAL / NOMBRE_CARPETA_3, base / NOMBRE_CARPETA_3, base):
+            if _es_raiz(c):
+                return c.resolve()
+
+    # Solo búsqueda acotada a las ubicaciones probables del checkout.
+    for base in dict.fromkeys((padre, Path.cwd(), Path.cwd().parent)):
+        coincidencias = {p.resolve() for p in base.glob(f"*/{NOMBRE_CARPETA_3}") if _es_raiz(p)}
+        if len(coincidencias) == 1:
+            return coincidencias.pop()
+        if len(coincidencias) > 1:
+            raise ErrorDatos("Hay varias carpetas de datos válidas; define FM_PROYECTO_RAIZ para elegir la correcta.")
     raise ErrorDatos(
-        "No se encontró la carpeta datos_procesados/ del proyecto. El dashboard debe "
-        "estar dentro del repositorio, junto a datos_procesados/ y salidas/."
+        "No se encontró la base procesada en el checkout. Comprueba que Streamlit "
+        "esté desplegado desde main y reinicia la aplicación. La carpeta esperada es "
+        f"{NOMBRE_GENERAL}/{NOMBRE_CARPETA_3}/datos_procesados/."
     )
 
 
