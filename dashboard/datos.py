@@ -19,7 +19,7 @@ import pandas as pd
 DIR_DASHBOARD = Path(__file__).resolve().parent
 CODIGO_MATRICULA = "2024200501G"
 NOMBRE_CARPETA_3 = "3_Base_de_datos_y_codigo_Amy_Pamela_Guadalupe_Cordova"
-NOMBRE_GENERAL = "Amy_Pamela_Guadalupe_Cordova_UNIDAD_II"
+NOMBRE_GENERAL = "Guadalupe_Cordova_Amy_Pamela_UNIDAD-II"
 
 # Columnas documentadas en diccionario_variables.md (32). Se exige su existencia.
 COLUMNAS_PANEL = [

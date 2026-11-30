@@ -4,9 +4,9 @@ Universidad Nacional del Centro del Perú · Facultad de Economía · Tema 79.
 
 ## Entrega académica
 
-- [Carpeta N.º 1 · Productos](Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/1_Productos_Amy_Pamela_Guadalupe_Cordova/)
-- [Carpeta N.º 2 · Desarrollo](Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/)
-- [Carpeta N.º 3 · Base de datos y código](Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/3_Base_de_datos_y_codigo_Amy_Pamela_Guadalupe_Cordova/)
+- [Carpeta N.º 1 · Productos](Guadalupe_Cordova_Amy_Pamela_UNIDAD-II/1_Productos_Amy_Pamela_Guadalupe_Cordova/)
+- [Carpeta N.º 2 · Desarrollo](Guadalupe_Cordova_Amy_Pamela_UNIDAD-II/2_Desarrollo_Amy_Pamela_Guadalupe_Cordova/)
+- [Carpeta N.º 3 · Base de datos y código](Guadalupe_Cordova_Amy_Pamela_UNIDAD-II/3_Base_de_datos_y_codigo_Amy_Pamela_Guadalupe_Cordova/)
 
 ## Portal interactivo
 

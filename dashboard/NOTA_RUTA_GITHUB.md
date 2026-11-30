@@ -3,7 +3,7 @@
 Esta copia es el dashboard animado v2 (proyecto Python/Streamlit).
 Se ha modificado **únicamente** `dashboard/datos.py` para localizar la base en:
 
-`Amy_Pamela_Guadalupe_Cordova_UNIDAD_II/3_Base_de_datos_y_codigo_Amy_Pamela_Guadalupe_Cordova/datos_procesados/datos_procesados_2024200501G.csv`
+`Guadalupe_Cordova_Amy_Pamela_UNIDAD-II/3_Base_de_datos_y_codigo_Amy_Pamela_Guadalupe_Cordova/datos_procesados/datos_procesados_2024200501G.csv`
 
 El archivo `dashboard/app.py` y `dashboard/requirements.txt` **no cambian**.
 La investigación, las otras tres carpetas, las animaciones, los filtros y las descargas no se alteraron.
