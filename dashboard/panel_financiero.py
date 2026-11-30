@@ -24,6 +24,7 @@ import exportes as ex  # noqa: E402
 import graficos as gr  # noqa: E402
 import metricas as mt  # noqa: E402
 import lectura_resultados as lr  # noqa: E402
+import visual_financiero as vf  # noqa: E402
 import nav  # noqa: E402
 import portal_config as pc  # noqa: E402
 import tabs_dashboard as td  # noqa: E402
@@ -308,10 +309,19 @@ td.ficha_indicadores()
 REG: dict[str, tuple[str, callable]] = {}
 
 
-def mostrar(nombre: str, titulo: str, constructor, nota: str | None = None):
+def mostrar(nombre: str, titulo: str, constructor, nota: str | None = None, animacion: bool = False):
     """Dibuja el gráfico con la paleta activa y lo registra para exportarlo."""
     fig = constructor(P)
-    st.plotly_chart(fig, config=CFG(nombre), key=f"g_{nombre}", theme=None)
+    if animacion:
+        fig = vf.animar_series(fig, P, bool(st.session_state.get("fm_reducir", False)),
+                                referencia=100 if nombre == "rentabilidad_acumulada" else 0)
+    if animacion and fig.frames:
+        # El motor del portal reproduce una vez cuando el gráfico entra en vista.
+        # Sin acceso al DOM, los controles nativos de Plotly siguen funcionando.
+        with st.container(key=f"fm_anim_{nombre}"):
+            st.plotly_chart(fig, config=CFG(nombre), key=f"g_{nombre}", theme=None)
+    else:
+        st.plotly_chart(fig, config=CFG(nombre), key=f"g_{nombre}", theme=None)
     REG[nombre] = (titulo, constructor)
     if nota:
         st.caption(nota)
@@ -328,7 +338,10 @@ tabs = st.tabs([":material/show_chart: Evolución", ":material/speed: Riesgo y d
 # 1. Evolución
 # ---------------------------------------------------------------------------
 with tabs[0]:
-    lr.mostrar_hallazgos(tabla("tabla2_riesgo_rentabilidad_por_tipo"), tabla("tabla3_modelo_principal"), tabla("tabla14_contrastes_tipo"))
+    T2_VIS = tabla("tabla2_riesgo_rentabilidad_por_tipo")
+    vf.mostrar_protagonistas(T2_VIS, tabla("tabla3_modelo_principal"), tabla("tabla14_contrastes_tipo"), P)
+    mostrar("comparacion_oficial", "Comparación oficial de categorías", lambda p: vf.figura_comparacion_oficial(T2_VIS, p),
+            "Tabla 2 oficial: las medianas se calculan entre fondos-series, no por patrimonio. No cambian con los filtros.")
     lr.mostrar_galeria(RAIZ)
     SER = DF if vista == "serie" else None
     mostrar("rentabilidad_mensual", "Evolución mensual de la rentabilidad",
@@ -336,12 +349,13 @@ with tabs[0]:
             "Rentabilidad mensual publicada por la AAF (observada), estimada si fue interpolada y recortada si fue winsorizada. "
             + ("Por tipo: promedio simple entre las series del filtro (igual peso, no por patrimonio). " if vista == "categoria" else
                "Marcas: ○ interpolado · × winsorizado · ◇ ambos. ")
-            + "Datos mensuales; no se generan observaciones diarias.")
+            + "Datos mensuales; no se generan observaciones diarias. Reproduce o recorre los meses con el control temporal.", animacion=True)
     IND = mt.indice_acumulado(DF, RET, vista)
     mostrar("rentabilidad_acumulada", "Rentabilidad acumulada (base 100)",
             lambda p: gr.fig_acumulada(IND, vista, p, COLORES if p is P else COLORES_CLARO, SUB),
             "Calculado: índice = 100 × ∏(1 + r) desde el inicio del periodo elegido. "
-            + ("Cada línea por tipo es una cartera de igual ponderación rebalanceada mensualmente." if vista == "categoria" else ""))
+            + ("Cada línea por tipo es una cartera de igual ponderación rebalanceada mensualmente. " if vista == "categoria" else "")
+            + "Reproducción opcional de los meses observados; la vista inicial muestra todo el periodo.", animacion=True)
 
     st.markdown("##### ¿En qué meses y categorías se concentraron las subidas y caídas?")
     mostrar("mapa_mensual_retornos", "Mapa mensual de rentabilidades", lambda p: lr.figura_mapa_mensual(CAT, p),
@@ -356,11 +370,11 @@ with tabs[1]:
     mostrar("volatilidad_historica", "Volatilidad histórica móvil",
             lambda p: gr.fig_volatilidad(VOL, vista, p, COLORES if p is P else COLORES_CLARO, SUB),
             "Variable X1 de la investigación (vol12): desviación muestral de los 12 meses previos (mínimo 6), multiplicada por √12. "
-            + ("Por tipo: mediana entre series." if vista == "categoria" else ""))
+            + ("Por tipo: mediana entre series." if vista == "categoria" else ""), animacion=True)
     CAI = mt.caidas(IND, ["tipo", "moneda"] if vista == "categoria" else ["id_fondo_serie"])
     mostrar("caidas", "Caída desde el máximo previo",
             lambda p: gr.fig_caidas(CAI, vista, p, COLORES if p is P else COLORES_CLARO, SUB),
-            "Calculado en el dashboard (no forma parte de las tablas de la investigación).")
+            "Calculado en el dashboard (no forma parte de las tablas de la investigación).", animacion=True)
 
     tipos_m = [t for t in gr.ORDEN_TIPOS if t in set(M.dropna(subset=['vol_anualizada']).tipo)]
     if tipos_m:
@@ -489,6 +503,7 @@ with tabs[5]:
     T3 = tabla("tabla3_modelo_principal")
     EST = estimar_filtrado(F.firma(), FIRMA, DF, RET)
     filtro_completo = len(DF) == len(PANEL)
+    vf.mostrar_hipotesis(T3, P)
     c1, c2 = st.columns(2)
     with c1:
         st.markdown("##### Panel completo · resultado oficial")
@@ -572,6 +587,8 @@ with tabs[5]:
         if F.tipos:
             t14 = t14[t14.tipo.isin(F.tipos) | t14.referencia.isin(F.tipos)]
         st.markdown("##### Contrastes de exceso mensual frente a Deuda (oficial, panel completo)")
+        mostrar("contrastes_holm", "Contrastes frente a Deuda", lambda p: vf.figura_contrastes(t14, p),
+                "Intervalos HAC al 95 % sin ajuste simultáneo; los símbolos distinguen el rechazo según p ajustado de Holm, no según el intervalo. Panel completo, filtrado solo por tipo y moneda.")
         st.dataframe(t14, hide_index=True, width="stretch")
         st.caption("Diferencia de medianas mensuales del exceso, HAC(3) y corrección de Holm. Filtrado por tipo y moneda; "
                    "el periodo es el del panel completo. Exploratorio, no causal.")

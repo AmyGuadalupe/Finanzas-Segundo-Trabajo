@@ -397,11 +397,73 @@
      6. Fin de cada ejecución de Streamlit y observación del DOM
      ------------------------------------------------------------------ */
   var temporizadorEscaneo = 0;
+  /* Reproducción financiera progresiva: una sola vez al entrar en vista.
+     No afecta la portada, los productos académicos ni los gráficos estáticos.
+     Se acciona el control nativo visible de Plotly; si cambia su DOM, queda
+     disponible la reproducción manual. No se modifican los datos. */
+  var ioFinanciero = null;
+  var animVistas = new WeakSet(), animObservadas = new WeakSet();
+  var SEL_ANIM = '[class*="st-key-fm_anim_"] .js-plotly-plot';
+  function botonAnim(g, etiqueta) {
+    return $$('.updatemenu-button', g).find(function(b) {
+      return (b.textContent || '').indexOf(etiqueta) !== -1;
+    });
+  }
+  function pulsarAnim(b) {
+    if (!b) { return; }
+    b.dispatchEvent(new W.MouseEvent('click', {bubbles:true, cancelable:true, view:W}));
+  }
+  function prepararAnimacionFinanciera() {
+    var m = meta();
+    if (!m || m.getAttribute('data-vista') !== 's2' || !('IntersectionObserver' in W)) { return; }
+    if (!ioFinanciero) {
+      ioFinanciero = new IntersectionObserver(function(entradas) {
+        entradas.forEach(function(en) {
+          var g = en.target;
+          if (!en.isIntersecting || en.intersectionRatio < .25 || animVistas.has(g)) { return; }
+          if (reducir() || D.hidden || !g.isConnected) { return; }
+          var play = botonAnim(g, 'Reproducir');
+          if (!play) { return; }
+          animVistas.add(g);
+          ioFinanciero.unobserve(g);
+          pulsarAnim(play);
+        });
+      }, {threshold:.25});
+      observadores.push(ioFinanciero);
+    }
+    $$(SEL_ANIM).forEach(function(g) {
+      if (reducir()) {
+        if (!g.__fmPausadoReducir) { g.__fmPausadoReducir = true; pulsarAnim(botonAnim(g, 'Pausar')); }
+        animVistas.add(g);
+        return;
+      }
+      g.__fmPausadoReducir = false;
+      if (!animObservadas.has(g) && !animVistas.has(g) && botonAnim(g, 'Reproducir')) {
+        animObservadas.add(g);
+        ioFinanciero.observe(g);
+      }
+    });
+  }
+  // La decisión del usuario tiene prioridad sobre la reproducción automática.
+  escuchar(D, 'click', function(e) {
+    if (!e.isTrusted || !e.target || !e.target.closest) { return; }
+    var b = e.target.closest('.updatemenu-button');
+    var g = b && b.closest('.js-plotly-plot');
+    if (g && g.closest('[class*="st-key-fm_anim_"]')) {
+      animVistas.add(g);
+      if (ioFinanciero) { ioFinanciero.unobserve(g); }
+    }
+  }, true);
+  if (mqReducir && mqReducir.addEventListener) {
+    escuchar(mqReducir, 'change', prepararAnimacionFinanciera);
+  }
+
   function escanear() {
     if (destruido) { return; }
     parcharAria();
     prepararContadores();
     prepararRevelado();
+    prepararAnimacionFinanciera();
   }
   function programarEscaneo() {
     clearTimeout(temporizadorEscaneo);

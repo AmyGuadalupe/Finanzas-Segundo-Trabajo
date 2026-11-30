@@ -6,7 +6,7 @@ Reglas de diseño aplicadas:
   categóricos siguen un orden fijo validado para daltonismo en pares adyacentes.
 - En la dispersión (todos los pares en pantalla) se resalta un solo tipo y el
   resto queda en gris, en lugar de usar cinco colores a la vez.
-- Un solo eje Y por gráfico; líneas de 2 px; rejilla fina y discreta.
+- Un solo eje Y por gráfico; trazos de alto contraste, patrones y símbolos; rejilla discreta.
 - Cada constructor recibe la paleta (clara u oscura) para poder exportar PNG
   siempre con la versión clara.
 """
@@ -21,8 +21,8 @@ ORDEN_TIPOS = ["Acciones", "Deuda", "Flexibles", "Fondo de fondos", "Mixtos", "E
 ORDEN_MONEDAS = ["PEN", "USD"]
 NOMBRE_MONEDA = {"PEN": "Soles (PEN)", "USD": "Dólares (USD)"}
 
-_SLOTS_CLARO = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6", "#e34948"]
-_SLOTS_OSCURO = ["#3987e5", "#d95926", "#199e70", "#c98500", "#d55181", "#0ca30c", "#9085e9", "#e66767"]
+_SLOTS_CLARO = ["#005FA3", "#B94700", "#007A59", "#7840A1", "#936000", "#A33168", "#48576A", "#713F25"]
+_SLOTS_OSCURO = ["#60B5FF", "#FF9965", "#43D6A4", "#C8A1FF", "#F0C65B", "#F389BE", "#AFC8E1", "#E4A77B"]
 
 PALETAS = {
     "light": dict(
@@ -42,6 +42,22 @@ FUENTE = "Inter, 'Segoe UI', system-ui, -apple-system, sans-serif"
 def color_tipo(tipo: str, p: dict) -> str:
     i = ORDEN_TIPOS.index(tipo) if tipo in ORDEN_TIPOS else 7
     return p["slots"][i]
+
+
+# El color no es el único canal de identificación. Las combinaciones son fijas.
+_TRAZOS = ("solid", "dash", "dot", "dashdot", "longdash", "longdashdot", "solid", "dash")
+_SIMBOLOS = ("circle", "square", "diamond", "triangle-up", "triangle-down", "pentagon", "hexagon", "cross")
+
+
+def estilo_serie(slot, color, p, n):
+    """Marcadores discretos (cada 6 meses y en el último dato), sin modificar x/y."""
+    i = int(slot) % len(_TRAZOS)
+    tamanos = [6 if k % 6 == 0 else 0 for k in range(n)]
+    if n:
+        tamanos[-1] = 9
+    return dict(mode="lines+markers", line=dict(color=color, width=3.0, dash=_TRAZOS[i], shape="linear"),
+                marker=dict(color=color, symbol=_SIMBOLOS[i], size=tamanos,
+                            line=dict(color=p["superficie"], width=1)), connectgaps=False)
 
 
 def colores_estado(p: dict) -> dict:
@@ -126,15 +142,15 @@ def fig_linea_tiempo(lt: pd.DataFrame, ini: str, fin: str, p: dict) -> go.Figure
     if lt.empty:
         return _vacio(p, titulo, "Sin datos para los filtros elegidos")
     fig = go.Figure()
-    tinta = {"PEN": p["texto"], "USD": p["tenue"]}
+    tinta = {"PEN": p["slots"][0], "USD": p["slots"][1]}
     f_ini = pd.Timestamp(ini + "-01") - pd.Timedelta(days=15)
     f_fin = pd.Timestamp(fin + "-01") + pd.Timedelta(days=15)
     fig.add_vrect(x0=f_ini, x1=f_fin, fillcolor=p["resalte"], line_width=0, layer="below")
     for mon in _monedas(lt):
         g = lt[lt.moneda.eq(mon)].sort_values("fecha")
         fig.add_trace(go.Scatter(
-            x=g.fecha, y=100 * g.rent, mode="lines", name=NOMBRE_MONEDA[mon],
-            line=dict(color=tinta[mon], width=2, shape="linear"),
+            x=g.fecha, y=100 * g.rent, name=NOMBRE_MONEDA[mon],
+            **estilo_serie(ORDEN_MONEDAS.index(mon), tinta[mon], p, len(g)),
             customdata=np.c_[g.series, g.mes],
             hovertemplate="%{customdata[1]} · " + mon + ": %{y:.2f} %<br>%{customdata[0]} series (promedio simple)<extra></extra>",
         ))
@@ -149,7 +165,7 @@ def fig_linea_tiempo(lt: pd.DataFrame, ini: str, fin: str, p: dict) -> go.Figure
 # --------------------------------------------------------------------------
 # Series temporales por moneda (categoría o fondo-serie)
 # --------------------------------------------------------------------------
-def _paneles(monedas, alto_panel=260):
+def _paneles(monedas, alto_panel=300):
     fig = make_subplots(rows=len(monedas), cols=1, shared_xaxes=True, vertical_spacing=0.1,
                         subplot_titles=[NOMBRE_MONEDA[m] for m in monedas])
     return fig, max(320, alto_panel * len(monedas) + 140)
@@ -165,8 +181,8 @@ def _lineas(fig, datos, ycol, escala, vista, p, colores_series, fmt, etiqueta_y,
                 g = d[d.tipo.eq(tipo)].sort_values("fecha")
                 extra = g[n_col] if n_col and n_col in g else pd.Series([""] * len(g))
                 fig.add_trace(go.Scatter(
-                    x=g.fecha, y=escala * g[ycol], mode="lines", name=tipo, legendgroup=tipo,
-                    showlegend=tipo not in vistos, line=dict(color=color_tipo(tipo, p), width=2),
+                    x=g.fecha, y=escala * g[ycol], name=tipo, legendgroup=tipo,
+                    showlegend=tipo not in vistos, **estilo_serie(ORDEN_TIPOS.index(tipo), color_tipo(tipo, p), p, len(g)),
                     customdata=np.c_[g.mes, extra],
                     hovertemplate=f"<b>{tipo}</b> · {mon}<br>%{{customdata[0]}}: %{{y:{fmt}}}{etiqueta_y}"
                                   + ("<br>%{customdata[1]} series" if n_col else "") + "<extra></extra>",
@@ -178,8 +194,8 @@ def _lineas(fig, datos, ycol, escala, vista, p, colores_series, fmt, etiqueta_y,
                 nombre = g.etiqueta.iloc[0]
                 color = colores_series.get(id_, (0, p["slots"][0]))[1]
                 fig.add_trace(go.Scatter(
-                    x=g.fecha, y=escala * g[ycol], mode="lines", name=nombre, legendgroup=id_,
-                    line=dict(color=color, width=2), customdata=np.c_[g.mes, g.tipo],
+                    x=g.fecha, y=escala * g[ycol], name=nombre, legendgroup=id_,
+                    **estilo_serie(colores_series.get(id_, (0, color))[0], color, p, len(g)), customdata=np.c_[g.mes, g.tipo],
                     hovertemplate=f"<b>{nombre}</b><br>%{{customdata[1]}} · %{{customdata[0]}}: %{{y:{fmt}}}{etiqueta_y}<extra></extra>",
                 ), row=i, col=1)
     return monedas
@@ -218,6 +234,7 @@ def fig_rent_mensual(cat: pd.DataFrame, ser: pd.DataFrame, vista: str, retorno: 
     estilo(fig, p, titulo, sub, alto=alto, paneles=True)
     fig.update_yaxes(title_text="% mensual")
     fechas_es(fig, datos.fecha)
+    fig.update_layout(hovermode="x unified", legend=dict(itemsizing="constant", groupclick="togglegroup"))
     return fig
 
 
@@ -233,6 +250,7 @@ def fig_acumulada(ind: pd.DataFrame, vista: str, p: dict, colores_series: dict, 
     estilo(fig, p, titulo, sub, alto=alto, paneles=True)
     fig.update_yaxes(title_text="Índice (inicio = 100)")
     fechas_es(fig, ind.fecha)
+    fig.update_layout(hovermode="x unified", legend=dict(itemsizing="constant", groupclick="togglegroup"))
     return fig
 
 
@@ -246,6 +264,7 @@ def fig_volatilidad(vol: pd.DataFrame, vista: str, p: dict, colores_series: dict
     estilo(fig, p, titulo, sub, alto=alto, paneles=True)
     fig.update_yaxes(title_text="% anual", rangemode="tozero")
     fechas_es(fig, vol.fecha)
+    fig.update_layout(hovermode="x unified", legend=dict(itemsizing="constant", groupclick="togglegroup"))
     return fig
 
 
@@ -260,6 +279,7 @@ def fig_caidas(cai: pd.DataFrame, vista: str, p: dict, colores_series: dict, sub
     estilo(fig, p, titulo, sub, alto=alto, paneles=True)
     fig.update_yaxes(title_text="% bajo el máximo")
     fechas_es(fig, cai.fecha)
+    fig.update_layout(hovermode="x unified", legend=dict(itemsizing="constant", groupclick="togglegroup"))
     return fig
 
 
@@ -530,11 +550,11 @@ def fig_tc_tasas(mensual: pd.DataFrame, ini: str, fin: str, p: dict) -> go.Figur
     m = mensual.sort_values("fecha")
     fig = make_subplots(rows=2, cols=1, shared_xaxes=True, vertical_spacing=0.12,
                         subplot_titles=["Tipo de cambio interbancario, fin de periodo (S/ por US$)", "Tasa interbancaria anual promedio del mes (%)"])
-    fig.add_trace(go.Scatter(x=m.fecha, y=m.tc_fin, mode="lines", name="TC fin de periodo", line=dict(color=p["slots"][0], width=2.2),
+    fig.add_trace(go.Scatter(x=m.fecha, y=m.tc_fin, name="TC fin de periodo", **estilo_serie(0, p["slots"][0], p, len(m)),
                              hovertemplate="%{x|%Y-%m}: S/ %{y:.4f} por US$<extra></extra>"), row=1, col=1)
-    fig.add_trace(go.Scatter(x=m.fecha, y=m.tasa_pen, mode="lines", name="Tasa interbancaria PEN", line=dict(color=p["slots"][1], width=2),
+    fig.add_trace(go.Scatter(x=m.fecha, y=m.tasa_pen, name="Tasa interbancaria PEN", **estilo_serie(1, p["slots"][1], p, len(m)),
                              hovertemplate="%{x|%Y-%m}: %{y:.3f} % anual<extra></extra>"), row=2, col=1)
-    fig.add_trace(go.Scatter(x=m.fecha, y=m.tasa_usd, mode="lines", name="Tasa interbancaria USD", line=dict(color=p["slots"][2], width=2),
+    fig.add_trace(go.Scatter(x=m.fecha, y=m.tasa_usd, name="Tasa interbancaria USD", **estilo_serie(2, p["slots"][2], p, len(m)),
                              hovertemplate="%{x|%Y-%m}: %{y:.3f} % anual<extra></extra>"), row=2, col=1)
     estilo(fig, p, titulo, f"Series mensuales usadas en el panel (var_tc y rf) · {ini} a {fin}", alto=520, paneles=True)
     fig.update_yaxes(title_text="S/ por US$", row=1, col=1)
